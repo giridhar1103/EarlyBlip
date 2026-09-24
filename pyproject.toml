@@ -1,0 +1,14 @@
+[project]
+name = "earlyblip"
+version = "1.0.0"
+description = "Which technologies software engineers are starting to talk about, from Hacker News and GDELT"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "uvicorn", "psycopg[binary]", "httpx", "pydantic", "numpy"]
+
+[project.optional-dependencies]
+eval = ["scikit-learn", "scipy"]
+experiments = ["scikit-learn", "scipy", "fastembed>=0.7,<0.8", "torch", "transformers"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
