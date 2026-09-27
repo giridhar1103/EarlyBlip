@@ -1,0 +1,6 @@
+{
+  "name": "earlyblip-screens",
+  "private": true,
+  "scripts": {"screens": "node tests/screens.cjs artifacts/screens http://127.0.0.1:8015/"},
+  "devDependencies": {"playwright": "1.61.0"}
+}
