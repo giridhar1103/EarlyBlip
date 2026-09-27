@@ -1,0 +1,25 @@
+[Unit]
+Description=EarlyBlip model worker (classifies new movers, writes notes)
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Runs as the operator identity because it holds the model CLI logins. Its database role can read the
+# counts and write only classifications, notes and run records (sql/005_grants.sql, 010_tech.sql).
+User=root
+WorkingDirectory=/opt/earlyblip
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+Environment=HOME=/root
+Environment="EARLYBLIP_DATABASE_URL=dbname=earlyblip host=/var/run/postgresql"
+Environment=EARLYBLIP_DATA_DIR=/var/lib/earlyblip
+ExecStart=/opt/earlyblip/.venv/bin/python -m earlyblip operator
+Restart=always
+RestartSec=30
+MemoryMax=1G
+CPUQuota=100%
+TasksMax=64
+
+[Install]
+WantedBy=multi-user.target

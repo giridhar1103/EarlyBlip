@@ -1,0 +1,31 @@
+[Unit]
+Description=EarlyBlip ingest worker (Hacker News and GDELT windows, backfill and live)
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=earlyblip
+Group=earlyblip
+WorkingDirectory=/opt/earlyblip
+Environment=PYTHONDONTWRITEBYTECODE=1
+Environment=PYTHONUNBUFFERED=1
+Environment="EARLYBLIP_DATABASE_URL=dbname=earlyblip host=/var/run/postgresql"
+Environment=EARLYBLIP_DATA_DIR=/var/lib/earlyblip
+ExecStart=/opt/earlyblip/.venv/bin/python -m earlyblip ingest --hn-lanes 2 --gdelt-lanes 4
+Restart=always
+RestartSec=30
+TimeoutStopSec=200
+MemoryMax=512M
+CPUQuota=150%
+TasksMax=32
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/earlyblip
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target
