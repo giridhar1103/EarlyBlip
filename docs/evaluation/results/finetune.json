@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-09-26T22:24:25.609240+00:00",
+ "train": 1598,
+ "test": 541,
+ "runs": [
+  {
+   "base": "sentence-transformers/all-MiniLM-L6-v2",
+   "with_thread": false,
+   "history": [
+    {
+     "epoch": 1,
+     "loss": 1.8336,
+     "val_macro_f1": 0.412,
+     "seconds": 362
+    },
+    {
+     "epoch": 2,
+     "loss": 1.4513,
+     "val_macro_f1": 0.42,
+     "seconds": 327
+    },
+    {
+     "epoch": 3,
+     "loss": 1.2281,
+     "val_macro_f1": 0.431,
+     "seconds": 343
+    },
+    {
+     "epoch": 4,
+     "loss": 1.0031,
+     "val_macro_f1": 0.457,
+     "seconds": 305
+    },
+    {
+     "epoch": 5,
+     "loss": 0.8727,
+     "val_macro_f1": 0.442,
+     "seconds": 337
+    }
+   ],
+   "train_seconds": 1700,
+   "vs_teacher": {
+    "macro_f1": 0.491,
+    "macro_f1_ci": [
+     0.442,
+     0.535
+    ],
+    "accuracy": 0.551,
+    "accuracy_ci": [
+     0.505,
+     0.593
+    ],
+    "n": 541
+   },
+   "vs_teacher_3class": {
+    "macro_f1": 0.553,
+    "macro_f1_ci": [
+     0.511,
+     0.596
+    ],
+    "accuracy": 0.599,
+    "accuracy_ci": [
+     0.56,
+     0.64
+    ],
+    "n": 541
+   },
+   "f1_by_class": {
+    "positive": 0.439,
+    "negative": 0.535,
+    "mixed": 0.32,
+    "neutral": 0.671
+   },
+   "inference_docs_per_second": 30.7,
+   "vs_strong": {
+    "macro_f1": 0.491,
+    "macro_f1_ci": [
+     0.445,
+     0.535
+    ],
+    "accuracy": 0.54,
+    "accuracy_ci": [
+     0.495,
+     0.586
+    ],
+    "n": 541
+   },
+   "aspect_micro_f1": 0.079,
+   "aspect_macro_f1": 0.039,
+   "first_hand_f1": 0.719,
+   "confidence_curve": [
+    {
+     "threshold": 0.4,
+     "coverage": 0.961,
+     "accuracy": 0.567
+    },
+    {
+     "threshold": 0.5,
+     "coverage": 0.828,
+     "accuracy": 0.592
+    },
+    {
+     "threshold": 0.6,
+     "coverage": 0.628,
+     "accuracy": 0.612
+    },
+    {
+     "threshold": 0.7,
+     "coverage": 0.418,
+     "accuracy": 0.624
+    },
+    {
+     "threshold": 0.8,
+     "coverage": 0.209,
+     "accuracy": 0.664
+    },
+    {
+     "threshold": 0.9,
+     "coverage": 0.041,
+     "accuracy": 0.818
+    }
+   ]
+  }
+ ],
+ "best": {
+  "path": "/var/lib/earlyblip/v2/artifacts/finetuned/ft-20260926T2224",
+  "version": "ft-20260926T2224",
+  "macro_f1": 0.491
+ }
+}

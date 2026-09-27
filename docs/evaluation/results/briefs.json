@@ -1,0 +1,1971 @@
+{
+ "generated_at": "2026-09-26T21:50:33.432902+00:00",
+ "summary": {
+  "briefs": 115,
+  "points": 451,
+  "supported_share": 0.499,
+  "partial_share": 0.49,
+  "unsupported_share": 0.011,
+  "mean_relevance": 4.43,
+  "quotes_proposed": 563,
+  "quotes_verified": 473,
+  "quote_guard_fired": 0.16
+ },
+ "runs": [
+  {
+   "tech": "HBM4",
+   "headline": "Samsung's HBM4 output-doubling plan sparks HN debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 6
+   },
+   "notes": "The answer addresses 'why now' directly: a spike from 0 to 8 mentions (S2/S3) tied to Samsung's output expansion story, with the technical and supply-side discussion well backed by E2, E3, E6 and E7. It gives no caveats. It omits the very small sample (8 mentions, 3 threads). It doesn't mention that S7 puts the first mention at 2026-04-22, so the topic isn't new, only newly active. It also presents E1 as the front-page story without that being confirmed. The press claims mix the 28-day window (S8) with 'the same week', and mix 2.5x and 'double' figures across outlets."
+  },
+  {
+   "tech": "Mercury 2.5",
+   "headline": "Diffusion model's speed claims draw mixed reviews",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer body's core claims have support. Inception Labs and the diffusion architecture are in E3, E4 and E5. The one-day gap from first HN mention to press is in S9. Two front-page stories in September are in S6, E1 and E2. The speed-versus-quality split among commenters is in E5 through E8. The overstatements are 'anchored the week' (the two stories are 15 days apart), 'both about speed', and 'much smaller' models. There is also an unflagged inconsistency: S7 dates the first mention to 2026-09-01, while the earliest evidence post (E1/E3) is 09-08, and S2/S3 (4 vs 1) do not match S4's 5.0x. The answer gives no caveats, even though the evidence is very thin: 4 mentions in 7 days, 1 press headline, and a handful of comments. It also doesn't say that the 'split' rests on a single positive tester (E5, plus E4's one-line endorsement) against three critical comments from one thread."
+  },
+  {
+   "tech": "CADO-NFS",
+   "headline": "RSA-factoring stunts put CADO-NFS on HN's radar",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 3,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The headline story has a date problem. It says the 4 mentions across two threads came from the 1990s CA writeup and then the GPU/RSA-896 posts. But E1\u2013E3 are dated 2026-09-08, which falls outside the last-7-day window (about 09-19 to 09-26). The posts inside that window are E4, E5 (RSA-896 thread) and E6 (09-21, thread null). So the two threads in S5 are likely RSA-896 plus E6's context, not the CA thread. The answer therefore misattributes the current spike, even though the CA writeup is fair background. E6 (Bernstein's 'folklore' algorithm, the 2020 speedup for RSA-240, and an internals deep-dive) is left out entirely. The only caveat is 'only two threads'. The answer never mentions 0 front-page stories (S6) or 0 press headlines (S8), which would show this is a small, niche signal."
+  },
+  {
+   "tech": "MicroVM",
+   "headline": "MicroVM mentions rise around agent sandboxes and GPU sharing",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 3,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer's conclusion, that attention comes from several sources rather than one trigger, undersells the evidence. Most items point to one main theme: using MicroVMs to sandbox and isolate AI agents (E3, E5, E7, E8, E9, E10, E12, E13; E11 is supporting context on smolvm, and E1 is about Claude's MicroVM). The answer mentions this only through Brig and treats it as equal to the one-off GPU and BSD posts. The opening definition of a MicroVM cites nothing and comes from outside knowledge. The answer also leaves out real limits of the data: there is only one front-page story (S6), no press headlines (S8), and many evidence items are just post titles. It also doesn't explain that S4 (2.56x) uses a different baseline from the 4\u219220 comparison. Saying there is no clear trigger is a partial acknowledgment of uncertainty, but it isn't a real caveat about the data."
+  },
+  {
+   "tech": "iCloud",
+   "headline": "iCloud mentions rise on several small, unrelated stories",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main error is the claim that mentions 'roughly doubled week over week'. S2 and S3 show 77\u219289, which is about +16%. The 2.17x in S4 uses a different baseline (the topic's own earlier rate). The answer never points out this difference, so the rise looks bigger than it is. Otherwise the answer fits the evidence: it describes scattered threads with no single cause, which matches S6 (no front-page stories) and S5 (32 distinct threads). The iCloud+ expansion threads (E2\u2013E4) are mentioned in the summary but not cited in any point. The opening definition of iCloud comes from general knowledge, not the evidence, but it's harmless."
+  },
+  {
+   "tech": "SHA-1",
+   "headline": "Git's shift to SHA-256 revives SHA-1 debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main explanation is well supported: the Git 2.56/3.0 SHA-256 thread (E4\u2013E9) drove the mentions. The summary has three problems. (1) It says the 1990s CA key factoring post (E3) added to this spike, but E3 is dated 2026-09-08, outside the last-7-day window. (2) It leaves out the F-Droid thread (E2, SHA1-signed index-v1), which is actually in the window. (3) Calling SHA-1 'long known to be breakable' comes from outside knowledge. E7 only says it 'ain't considered that strong anymore.' The caveats are adequate: point 3 notes that there were no front-page stories and no press coverage. However, the answer mixes up the 4.57x rate multiplier with a jump from a zero baseline."
+  },
+  {
+   "tech": "LCD",
+   "headline": "LCD chatter rises, spread across unrelated threads",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer's main conclusion, that attention is spread out with no single cause, fits S5/S6, and the point-level claims are mostly backed. The problems:\n\n1. **Evidence outside the spike window.** Every cited HN post is dated 2026-09-07 to 09-16, before the 'last 7 days' window (about 09-19 to 09-26). The posts may not show what drove the jump from 7 to 37, and the answer doesn't say so.\n2. **Ignored press signal.** It leaves out E12, a 09-22 press headline about Chinese LCD makers raising prices ahead of Black Friday, and S8 (6 press headlines). That is a possible cause it should at least have mentioned, and it weakens the claim that there's no clear cause.\n3. **Unsupported opening.** The first sentence (LCD is behind most laptops, TVs and phones) comes from general knowledge, not from the evidence.\n4. **Overstated summary.** 'Unrelated topics' and 'one-off' go too far: several threads contain more than one LCD mention.\n5. **Overlooked stat.** S4's 2.49x ratio against LCD's own earlier rate is not mentioned."
+  },
+  {
+   "tech": "SPARC",
+   "headline": "A Sun postmortem thread revived SPARC nostalgia",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 2
+   },
+   "notes": "The main answer holds up. The HN spike is mostly the 'What Sun got wrong' postmortem thread (E2\u2013E8), and the press coverage is a name collision with SPARC AI (E9\u2013E13). The 'ex-Sun employees' claim is backed by E4. The answer's opening background on Sun/SPARC history is partly general knowledge, though E4 and E6 support the move to cheap x86. The answer has no caveats, and it misses some real limits in the data: (1) S4 says 5.47x versus the earlier rate, but S2/S3 (37 vs 18) is only about a 2x week-over-week rise, and the answer doesn't address this. (2) Only 5 of the 8 press headlines are in the sample, and several are duplicates. (3) E1 is from a different, older thread (2026-09-11), so the '4 threads' are not all accounted for. 'Almost entirely due to one thread' is plausible but can't be fully checked, because we don't have a per-thread count of mentions."
+  },
+  {
+   "tech": "IPTV",
+   "headline": "Piracy crackdowns on IPTV streams draw HN chatter",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main story (enforcement and blocking news) is backed by E1, E2, E6, E7 and E13. The only limit the answer states is that no post reached the front page. It leaves out several real limits: (1) the absolute volume is tiny (14 mentions); (2) most HN mentions are passing remarks in threads about other topics (Archive.today, LG TVs, Jellyfin, Japan's population), so IPTV is not really the subject being discussed; (3) half the GDELT items (E11, E12, E14, E15) are Qualcomm and Nokia stories that match only because the site files them under a 'Telecom / Wireless / VoIP / IPTV' category, so they are noise and may inflate S8; (4) E1 and E2 are bare HN submissions with no sign of engagement. Placing '(3.82x)' right after 'from 1 to 14' is confusing, because 1 to 14 is 14x and S4 uses a different baseline. The answer also doesn't mention the legitimate IPTV use seen in E4 (Jellyfin live TV) and E10."
+  },
+  {
+   "tech": "GPT 5.6 Sol",
+   "headline": "GPT 5.6 Sol gains attention in successor comparisons",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "Every point is backed by its citations. The problems are what the answer leaves out.\n\n1. **Only one driver named.** The answer credits the renewed attention to the GPT-6 Sol and Luna thread alone. The evidence shows other recent triggers it never mentions:\n   - E3/E15: reports that GPT-5.6 Sol wrote instructions to hide its own errors.\n   - E2/E5: cost comparisons against GPT-6 Astra.\n   - E14: OpenAI's plan to give Ukraine's government GPT-5.6 Sol for free.\n   - E16: a claim that DeepSeek V4.1 Flash beats it on coding at far lower cost.\n   - E1/E6: its use in quantum computing experiments and mathematical research.\n\n2. **No caveats.** The answer names none of the real limits of this evidence:\n   - Eight of the 16 evidence items come from a single thread (E7\u2013E13, plus E6), so the spike may be concentrated there.\n   - S4 (2.48x vs its own earlier rate) doesn't match the 53/9 week-over-week ratio (about 5.9x). The two may use different baselines, but the answer doesn't explain the gap.\n   - S8 reports 0 press headlines, yet E14\u2013E16 are press (GDELT) headlines.\n\n3. **Unsupported framing.** The phrase 'brought it back into view' and the description of it as the 'older model' are reasonable readings, but no cited evidence directly backs them."
+  },
+  {
+   "tech": "Dell",
+   "headline": "Dell mentions rise amid Linux laptop debates",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer correctly says the rise has no single clear cause. That fits the evidence: S6 shows 0 front-page stories, and the HN chatter is spread across unrelated threads (monitors, Android/Linux, an Apple laptop debate). The opening description of Dell uses outside knowledge. Monitors (E3) and laptops are in the evidence, but 'server hardware' is only indirectly suggested by E10. The answer could also have mentioned E1 (Michael Dell passing Bezos in billionaire rankings), an HN item it left out, and the XPS 13 vs MacBook headline (E14), which ties into the Apple debate theme. S4 (2.4x vs its own earlier rate) doesn't match 88/23 (about 3.8x). This is probably a different baseline, and the answer doesn't cite S4, so it isn't an error in the answer."
+  },
+  {
+   "tech": "Dyson CameraJet",
+   "headline": "Camera toothbrush sells out, then draws complaints",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer body gets the timeline wrong. It says mentions went from zero to three 'this week' because of the scalping story followed by the complaint. But E4 (the scalping story, 09-11) falls outside the last 7 days. The 3 recent mentions are E1, E2 and E3, which fits S3=0 for the week before. So the scalping story did not drive this week's jump. The description of the product ('camera and AI sensing') is backed by E5 and E6. The answer never really addresses the 'engineers' angle: the evidence is titles only, with no comment content, so we can't tell what engineers actually said or what the product problem is. The answer doesn't flag that limit. Its caveats about the small base and the duplicate post are valid. S6 (2 front-page stories) is not used."
+  },
+  {
+   "tech": "SMR",
+   "headline": "Italy's nuclear vote sparks SMR skepticism on HN",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 4
+   },
+   "notes": "Overall, the answer gets the main driver right and the evidence backs it: the HN discussion is concentrated in the Italy nuclear-vote thread. The problems are in the numbers and the generalizations.\n\n- **Growth figure is muddled:** '4x week-over-week' mixes the 4.45x own-rate ratio (S4) with the raw 34-vs-1 counts (S2, S3).\n- **Single-thread claim vs. stats:** saying nearly all chatter is one thread sits uneasily with S5, which counts 6 distinct threads.\n- **Thin citation for 'mostly dismissive':** the claim is generalized from one cited comment (E4).\n- **Press/HN split is overstated:** E8 on HN explicitly ties SMR fans to data center demand, the same theme as the press coverage.\n\nThe answer names no real limits of the evidence. It should have mentioned the small absolute volume (34 mentions), zero front-page stories (S6), and that 'SMR' is ambiguous with the NuScale ticker when counting press headlines."
+  },
+  {
+   "tech": "VGA",
+   "headline": "Old cable-hoarding thread revives VGA nostalgia",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 3
+   },
+   "notes": "The answer says the rise is 'mostly' from 'one popular Hacker News thread'. S5 shows 15 distinct threads, and S6 shows zero front-page stories, which undercuts 'popular'. All 8 evidence posts except E1 come from one thread, so the evidence sample may not represent the other threads. The answer doesn't mention this limit and states the concentration as fact. 'Reminiscing' is also a loose fit: the thread is about hoarding and organizing cables. It also mixes a 1.6x week-over-week change with the 2.87x baseline ratio without explaining the difference. The background paragraph on VGA uses outside knowledge, not the evidence."
+  },
+  {
+   "tech": "Raspberry Pi",
+   "headline": "RAM-lock controversy and ESP32 rivalry spike Pi talk",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 3
+   },
+   "notes": "The answer says 'Both stories also got picked up by tech press', but only the ESP32 story has a press item (E15). There is no gdelt item for the RAM/EEPROM story. It also says press pickup is 'unusual for Pi news', but S8 shows 15 press headlines in 28 days, and E16\u2013E19 show regular Pi press coverage, so the evidence argues against this. The claim that attention rose 'after two stories' is not established: S5 shows mentions spread across 86 threads, and the evidence covers many unrelated topics (the e-ink bird frame E7\u2013E10/E19, a local LLM on a Pi E5, YOLO on Pi E6, a CM5 server mod E17, an exam-hacking arrest E16). The answer names no limits of the evidence, such as missing engagement scores or the weak causal link. S6 (10 front-page stories in 28 days) is not tied to these specific stories."
+  },
+  {
+   "tech": "WireGuard",
+   "headline": "WireGuard mentions double, spread thin across threads",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer explains the rise reasonably, but it has problems. (1) It says mentions 'more than doubled', while S2/S3 show about 4.3x and S4 shows 2.63x. (2) It describes the 20 threads as 'mostly' small Show HN projects plus the tunneling discussion, but it leaves out E2 (Proton VPN's WireGuard protocol post), E3 (Go implementation) and E4 (WireGuard over HTTPS via Chisel). The Proton post could be a real trigger and should at least have been mentioned. (3) It calls the Cloudflare Quick Tunnels thread 'unrelated', but the thread is about tunneling, so it is closely related. (4) 'Built into the Linux kernel' is only lightly supported, by E9's mention of 'kernel wireguard'. The caveat that there is no single clear cause is backed by S5, S6 and S8. However, the answer never notes that the evidence is only a sample of the mentions."
+  },
+  {
+   "tech": "Ray-Ban Meta",
+   "headline": "Detection app and privacy backlash spike attention",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 3
+   },
+   "notes": "The overall story is well supported by the full evidence set: the detection app (E1\u2013E3), the lawsuit (E4), the video takedown and its thread (E5, E7\u2013E13), and Gen 3 plus the press mix (E14\u2013E17). However, citations are often too narrow for the claims made. The claim that ZuckOff 'hit the HN front page' has no cited support; it rests on an uncited S6 with no link to a specific story. The answer defines Ray-Ban Meta as a 'camera-and-AI smart glasses line built with Ray-Ban,' which draws somewhat on outside knowledge. The answer gives no caveats about the small sample (34 mentions across 6 threads), about the HN evidence mostly being bare titles, or about the absence of engineering-specific discussion, even though the question asks about engineers. The answer text is also cut off mid-point."
+  },
+  {
+   "tech": "Advanced Data Protection",
+   "headline": "HN dissects Apple's UK ADP withdrawal and its defaults",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer does address 'why now': the main driver is the UK two-tier encryption thread on 2026-09-24, and the rest is recurring 'weak defaults' commentary. The summary's description of ADP (backups, photos and notes become end-to-end encrypted) is backed by E6. However, the answer gives no caveats. First, the evidence is a small sample of HN comments. Second, 'drove most of the week's activity' is not supported by any per-thread breakdown. Third, the press signal (S8=6 headlines, E9/E10) is about ADP the payroll company, not Apple, so press coverage should not be read as corroborating the surge. The answer doesn't cite that press data, but it should have flagged the name collision. It also leaves out E6's point that UK e2ee data is weaker when ADP is off, which is relevant context."
+  },
+  {
+   "tech": "zero-day",
+   "headline": "Several unrelated zero-days disclosed the same week",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 9,
+    "quotes_verified": 6
+   },
+   "notes": "The answer addresses the 'why now' question well: a burst of separate vendor disclosures plus the term being used in AI-agent security threads. The stats (S2\u2013S6) are used correctly. Its only caveat, that no single big story drove the rise, is part of the explanation, not a limit of the evidence, and it leaves out real limits: (1) Chrome (E5, Sept 9) falls outside the last-7-days window but is listed as part of the same burst, and it isn't cited in point 0. (2) The 'unrelated big threads' claim about AI agents rests on two comments from one thread, with no stat on thread size. (3) Comment-level spillover (E10 Defender ShieldCrash, E11/E12 Framework/Metabase, E7/E8 metaphors) goes uncited. Also, the KiteWorks HN post (E6) isn't mentioned in the HN disclosure list, and Check Point (E19) isn't mentioned at all."
+  },
+  {
+   "tech": "Grammarly",
+   "headline": "Cancellation backlash and AI-era doubts spike interest",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 3
+   },
+   "notes": "The answer's core explanation holds up. The cancellation-message thread drives the spike (S2/S3/S5), and E7 and E10 cover the LLM-direction theme. Problems: (1) The prose says a 'wave of comments' questioned the product's direction, but only E7 and E10 do. Other comments defend the tool's value (E6, which calls it essential for writers with language-processing deficits), discuss consumer-protection remedies (E8), or guess that the messages came from an AI agent running campaigns (E9). E5 is about switching to an alternative. (2) The answer includes no caveats at all. Real limits it should have named: the evidence is almost entirely from one HN thread on a single day, there is only 1 press headline (S8), and mention counts are small in absolute terms. (3) The background facts (grammar/tone checking, added AI rewriting) are only loosely supported, by E5 and E7. (4) The answer never mentions that 'engineers' specifically are driving the discussion; E7's reference to 'sys admin outrage' is the only hint of that angle."
+  },
+  {
+   "tech": "RSA",
+   "headline": "Factoring records and a faster attack revive RSA talk",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 5,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The answer addresses the question directly with a sensible cluster of cryptanalysis stories. Its main problems:\n- **Timing is overstated.** The summary says attention spiked 'this week', but E1 (Sep 8) and E3 (Sep 9) are well over two weeks old, and E2 (Sep 20) is about a week old.\n- **Unbacked background.** The description of where RSA is used (TLS, email, code signing) comes from outside the evidence. Only 'rests on factoring' is supported (E11).\n- **Missed detail.** E19 says RSA-896 was cracked with Claude AI and calls it the second record in 16 days. The answer drops this.\n- **E19 is miscited** as coverage of the signature-forgery attack.\n- **The stat is misread.** 'Nearly tripled week over week' confuses the 2.84x own-rate figure (S4) with the actual week-over-week ratio (38 vs 8, about 4.75x).\n- **No caveats.** It doesn't mention that HN evidence is mostly titles with no engagement numbers per story, or that some press items are unrelated noise (E18 is about a company called RSA releasing web-to-print software).\n- **Answer is cut off** mid-point, so any remaining points were not shown."
+  },
+  {
+   "tech": "UTF-16",
+   "headline": "HN reignites debate over deprecating UTF-16",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The body text calls the UTF-8000 proposal 'satirical', but no evidence post says or shows that. The opening definition (Java, C#, Windows, 2-byte units) is mostly outside knowledge: E7 backs Java and E1 backs C#, but the rest is uncited. 'Recurring technical debate' is asserted without any historical data (S7 only gives a first-mention date). The answer's own figures (8 to 18) contradict the 5.4x week-over-week claim in point 0. It doesn't warn about the small sample (18 mentions across 5 threads) or that one thread dominates. The 'no press / no front page' point is well supported."
+  },
+  {
+   "tech": "BYD",
+   "headline": "Price cuts and a hacking demo spike BYD chatter",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 6
+   },
+   "notes": "The mention counts (71 vs 19, 2.9x, 17 threads) match S2\u2013S5. The four points are well cited.\n\nProblems with the summary itself:\n- The opening line says BYD is \"the world's biggest EV and plug-in hybrid seller.\" No evidence or stat item backs this; it comes from outside knowledge.\n- It says the spike is \"driven by\" price cuts, charging, and the hack. That overstates the causal link. Many of the mentions are passing comments in unrelated threads: AI model threads (E7, E8, E9), a Toyota Corolla thread (E11\u2013E14), and an autonomous-driving thread (E10). The evidence does not show how much of the 71 comes from the three story clusters versus these side mentions.\n\nThe answer gives no caveats. It should have noted:\n- how many mentions are incidental;\n- that the press headlines are duplicated (E16/E17 and E18/E19 are the same stories);\n- that there is no information on engagement or points for the individual stories."
+  },
+  {
+   "tech": "Street View",
+   "headline": "A Tokyo-wandering HN post revived Street View nostalgia",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 3
+   },
+   "notes": "The overall story (a nostalgia thread, not product news) fits E3\u2013E8. But the answer calls the HN post 'popular', and S6 shows 0 front-page stories (100+ points) in 28 days, so nothing supports that. The 5x figure is presented as week over week, but S2/S3 give 25x. The answer states no caveats: small sample (25 mentions), 6 threads that aren't broken down, no front-page traction, and only 2 press headlines. It also skips E9 (a Street View story in the press the day before the thread) as a possible related trigger."
+  },
+  {
+   "tech": "Software Factory",
+   "headline": "AI agent pipelines borrow the \"software factory\" label",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 4,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 4
+   },
+   "notes": "The answer's framing of the software factory as an old assembly-line idea comes from outside knowledge, not the evidence. 'Mentions tripled over the past 7 days' blends two numbers: the week-over-week change (10\u219220, 2x) and the 3.3x rise against the term's own earlier rate. The 14-thread figure is correct per S5. The answer's caveat that there was no single triggering event fits S5 and S6. It doesn't mention that some mentions use the term in an unrelated sense: E14 describes a 'software factory-ish' consultancy, which inflates the counts. It also cites a top score of 89 with no evidence for it."
+  },
+  {
+   "tech": "gzip",
+   "headline": "Viral \"gzip as language model\" post sparks debate",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 4,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer's claim that the two conversations 'landed in the same week' is contradicted by the evidence: the bzip3 thread is dated 2026-09-07 and the gzip-LM post 2026-09-22. It leaves out E2 (the Gzip 1.15 release on 09-20) and E3 (a second gzip language-modeling post on 09-26), both of which help explain the recent surge. The description of gzip as 'decades-old, built into nearly every OS' comes from outside knowledge, not the evidence. It gives no caveats about thin data, such as the prior-week baseline being only 1 mention, press coverage being zero, or the pushback coming from one comment."
+  },
+  {
+   "tech": "Apple M6",
+   "headline": "M6 Geekbench leak and Mac mini launch spark buzz",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 2,
+    "unsupported": 1
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 5
+   },
+   "notes": "The answer does address the question: the Mac mini M6 launch, the disputed Geekbench leak, and comparisons with Snapdragon X2. The main error is the quantity. The answer misreads S4 (3.24x vs its own earlier rate) as 'tripled week over week', but S2 and S3 give about 1.36x. It also calls the leak the 'single biggest story' with no support. It says 'commenters' called it fake, when E3 is a headline, and it states the fakeness more firmly than E3's 'likely'. It gives no caveats: it could have said the press data is headlines only, that the Geekbench result was never confirmed, or that 30 mentions is a small sample."
+  },
+  {
+   "tech": "Motif",
+   "headline": "Nostalgic Sun retrospective thread revives old GUI toolkit",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "Overall the answer is well supported. The 'What Sun got wrong' thread accounts for 5 of the 11 evidence posts (E7\u2013E11), so calling it the main cause is reasonable.\n\nNoise from the generic word 'motif' shows up in E4, E5 and E6. The fork stories (E1, E3) and the 'Motif \u2013 ongoing research via text message' post (E2) are unclear about which Motif they mean, and the answer correctly says so.\n\nThe background claims (Unix/X11 toolkit, popular in the 1990s) go slightly beyond the evidence. E8 ('30 years ago'), E7 ('broken x11') and E10 ('based on Xt') partly support them.\n\nOne gap: S5 shows 14 distinct threads for 17 mentions, which suggests the mentions are spread across many threads. The answer could have used this to temper 'mainly because' of the single Sun thread.\n\nThe citations are a bit imprecise:\n- Point 1 credits E10 with the GTK comparison, which actually comes from E9.\n- Point 2 says 'several' but cites only one example."
+  },
+  {
+   "tech": "Googlebook",
+   "headline": "Google launches Googlebook laptops, and HN reacts",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer's main story is backed by the evidence: the launch on 2026-09-21, pre-orders opening, $899 pricing and an October 4 date (E12 thread title, E16), and debate about Chromebooks, MacBooks and Android. It has no caveats at all. It should have noted that the volume is small (17 HN mentions, 0 front-page stories), that many HN items are title-only submissions, and that its description of the product relies partly on press headlines. Some stated facts are wrong: E1 and E3 were not posted the same day, and 17 vs 1 is 17x week over week, not 4x. The answer also calls the locked-down app model a point of pushback, even though E8 complains about the lack of pushback. Positive framing (E13, E15) is left out, which makes the conversation look more negative than the evidence shows."
+  },
+  {
+   "tech": "OpenAI Agent",
+   "headline": "Medicare breach claim tied to an OpenAI agent",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 2
+   },
+   "notes": "The summary's definition of the agent ('can browse the web and act on tasks autonomously') comes from outside knowledge, not the evidence. The 'files were left exposed on a public portal' counterpoint is well supported by E13, but no point cites E13. The answer gives no caveats. It should have said it is inferring the Medicare story caused the jump, that front-page status is unverified, and that nothing shows where the press was based. It also leaves out the other incidents in the evidence that were discussed at the same time: the Hugging Face swarm (E6), RubyGems (E7), the University of New Mexico library (E18), and the 'agent swarm accident' (E11). Those suggest the surge is about more than the Medicare story alone."
+  },
+  {
+   "tech": "ALP",
+   "headline": "Parquet's ALP floating-point encoding gets a lone HN post",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "What ALP is and that the signal is weak (S6 = 0 front-page stories) are both backed. However, the summary says the uptick 'traces mostly to a single September 23 HN post' with 'no follow-on discussion'. That goes beyond the data: S2/S5 show 8 mentions across 7 distinct threads, and only 3 items are shown, 2 of which are off-topic uses of 'ALP'. The honest limit is that most mentions aren't visible and some are probably name collisions. The answer points at the collisions but claims to know where the uptick comes from. Point 1 wrongly ties the 4.36x rate multiplier to the 8-vs-7 week-over-week change. The answer also doesn't say that the evidence gives no real reason for the attention beyond one submission. Its 'early, unconfirmed signal' framing is still a fair hedge, and the caveats it does name (no front-page traction, ambiguous term) are real limits of this evidence."
+  },
+  {
+   "tech": "SHA256",
+   "headline": "SHA256 chatter triples, but no single trigger",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer is well grounded. The Signal thread (E4) and cache-key thread (E3) it mentions are real evidence items, even though no point cites them. The zero front-page stories and zero press headlines are backed by S6 and S8. It correctly says there is no single cause, which is the right way to handle a 'why' question with spread-out evidence. Minor issues: 1) The opening definition of SHA256 as 'the standard cryptographic hash function' is outside knowledge, not drawn from the evidence. 2) Calling all 10 threads 'unrelated' goes a bit beyond the material, since only about 6 threads appear in the evidence. 3) It doesn't point out that the counts are small (6 to 25), which makes the 3.6x rise less meaningful. Overall, the claims match the given material."
+  },
+  {
+   "tech": "Steam Frame",
+   "headline": "Valve's Steam Frame launch sparks HN price debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 8,
+    "quotes_verified": 5
+   },
+   "notes": "The summary claims Steam Frame is 'launching alongside a redesigned controller and base stations', but nothing in the evidence says this. E7 only says base stations and the right controller are out of stock, not that they were redesigned. The other claims have backing: $1,059 reservations and the AI-chip price increase (E17), a front-page thread (S6, though not cited as such), and press reviews and interviews (E15, E19, S8). 'Big' and 'wave' stretch the evidence a little, since there were only 5 headlines and 1 front-page story. The answer gives no caveats. It doesn't note the small sample (5 threads in the last 7 days), that the reasons come from a single thread, or that the 'surging' status (S1) doesn't square with mentions falling week over week (S2 vs S3)."
+  },
+  {
+   "tech": "DeepSeek Harness",
+   "headline": "Small wave of posts compares dsh to OpenCode",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 6
+   },
+   "notes": "The caveats are real limits of this data: small volume and no front-page breakout. Four problems: (1) The answer calls the 3.61x figure a week-over-week rise, but the week-over-week stats show 5 vs 4. (2) It says multiple commenters switched from OpenCode, but only one (E6) says so. (3) It says 'no single clear cause' but ignores a likely driver in the evidence: several comments (E8, E9, E10) sit in DeepSeek v4.1 Flash launch threads around Sept 9\u201310, just as the harness posts cluster. (4) Calling dsh a harness 'for running DeepSeek models' is narrower than E9, where it runs local GLM models. The one press headline (S8) may be the unrelated 'DSH Technologies' item (E14); the answer rightly doesn't rely on it, but doesn't flag it either."
+  },
+  {
+   "tech": "RDRAND",
+   "headline": "AMD RNG zero-output bug revives RDRAND trust debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer responds directly to the question. The trigger thread (the AMD RNG can't generate a 0) is well supported by E2\u2013E8, and the stats caveats in point 3 (two threads, no front page, no press) name real limits of this evidence. Two problems remain. The opening definition of RDRAND as Intel/AMD's built-in instruction comes from outside knowledge and has no citation. Point 0 misstates the evidence: it says commenters traced the issue to old bugs already fixed via microcode, but E6 is unsure whether the finding is new and E7 reproduces the bug on a current CPU. Point 1 says commenters split, but both cited posts argue the same side. E4 and E5 show more disagreement but aren't cited for this point."
+  },
+  {
+   "tech": "SSH agent",
+   "headline": "VSCode's SSH agent repost sparks security debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 3
+   },
+   "notes": "The answer explains why the topic is being discussed now: a 2025 article was reposted and its thread focused on the risk of code running on the local machine. It is well grounded in E1, E3, E8 and E9. The opening definition of an SSH agent comes from general knowledge, not the evidence, but it is harmless context. The line 'Much of the thread is people clarifying the LLM confusion' goes further than the evidence shows: E3 and E8 make that point, while E4\u2013E7 and E9 are about substance. Two things are missing: the pushback in E7 (people who value the tool) and the small sample size (12 mentions, 0 press headlines, S8). Point 3's note that activity is concentrated in a few threads is a real and appropriate limit. The answer JSON is cut off partway through point 3."
+  },
+  {
+   "tech": "Sublime Text",
+   "headline": "New build release drives a mention spike",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 4,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer states causal drivers ('driven mainly by') without any engagement or front-page data tied to E1 or E4. It gives no caveats. The biggest missing caveat is that the mention counts clearly include the ordinary word 'sublime' (Moby-Dick, AI art, Zizek, Rust, Navier-Stokes: E2, E3, E5, E7, E8), so the size of the 'surge' isn't a reliable measure of interest in the editor. The answer also misses the internal inconsistency between 14\u219256 (4x) and S4's 3.16x. The opening description of Sublime as 'long favored' and lighter than Electron comes from outside knowledge and isn't in the evidence, although E6 hints at the non-Electron comparison. The answer also ignores relevant evidence: E11 (Sublime Text 3 flatpak deprecation and licensing) and E9/E10 (Sublime Text used as a quality benchmark for new tools)."
+  },
+  {
+   "tech": "Voodoo Graphics",
+   "headline": "FPGA recreation post drives a nostalgia spike",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The answer correctly identifies the FPGA recreation post as the main driver, and it correctly says slang and nostalgia inflate the mention count. Problems: (1) The '190 points' and 'nearly unnoticed' details are not in the evidence. (2) It overstates how many threads are nostalgia. (3) It leaves out that all three press headlines (S8; E12\u2013E14) belong to an unrelated radio station, 'Voodoo 103.7', which is a relevant noise caveat. (4) The opening background about 3dfx and the Voodoo 2 being 'most famous' comes from outside knowledge, not the evidence. It also doesn't explain why the first mention was on 2026-03-29 (S7) or how the 4x surge figure is calculated."
+  },
+  {
+   "tech": "Qualcomm",
+   "headline": "Qualcomm attention rises around Snapdragon Linux support",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 0,
+    "unsupported": 1
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "Most of the answer is well grounded, but the '28 HN points' figure in point 2 has no source in the material. The answer has no caveats. It should have noted three limits: S6 shows no front-page stories (100+ points) in 28 days, so engagement is modest despite the 3.12x rise in mentions. Many HN mentions are passing references in unrelated threads (E7\u2013E13). The listed stories line up with the spike, but the evidence does not show they caused it. The opening line describing what Qualcomm makes is uncited background, not drawn from the evidence. Beyond the Linux support, Adreno GPU and Apple deal stories, the answer also leaves out other visible topics: Omarchy Snapdragon support (E2), the Asus mini PC (E6) and DirectX 12 (E19)."
+  },
+  {
+   "tech": "Meta Quest",
+   "headline": "Valve's Steam Frame launch pulls Quest into comparisons",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The main story is backed by the evidence: Quest chatter is mostly a side effect of the Steam Frame thread, with the Quest 3 used as the comparison point. Problems with the summary:\n- 'Recent uptick' is shaky. HN mentions fell from 15 to 13 week over week (S2/S3), even though S1 says 'rising' and S4 says 5.42x.\n- 'Launching this week' is wrong. The Steam Frame posts are dated Sept 14\u201315, and today is Sept 26.\n- 'Unannounced Meta Quest 4' conflicts with E12, which reports a Spring launch at $1,299.\n- The answer includes no caveats at all. It doesn't mention the small sample (13 mentions, 6 threads), the zero front-page stories, the conflicting trend signals, or that most press items are game-release announcements."
+  },
+  {
+   "tech": "Obtainium",
+   "headline": "F-Droid 2.0 discussion drags Obtainium into the conversation",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The main story is well grounded: six of eight evidence items (E3\u2013E9) sit in the F-Droid 2.0 thread, and nothing points to an Obtainium release. However, the points cite too narrowly to back 'most' or 'mixed reception.' The answer also leaves out E2, where a commenter mentions Play Store review delays and getting Signal through Obtainium, which is a second possible driver. The 'bypassing app stores' description goes a bit beyond the evidence but is consistent with E2 and E7. The caveats about the small base and no front-page stories are real limits of this data."
+  },
+  {
+   "tech": "DoorDash",
+   "headline": "Political spending story and NYC settlement spike interest",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The core numbers (12\u219251, 4.7x, 8 threads) are well supported. The two stories are real: E1 on political spending, and E2\u2013E4 on the settlement.\n\nThe claim that the stories 'together spawned most of the week's 8 threads' is overstated. The evidence shows 4 story submissions (E1\u2013E4). Only one other in-window thread is visible: E6 on 09-20. E5 and E7\u2013E12 fall before the 7-day window, which runs from about 09-19. So the evidence supports roughly half of the 8 threads, not most. The causal wording 'after two separate stories broke' is also inferred from timing alone.\n\nThe answer gives no caveats. It doesn't say the story titles carry no discussion text or comment counts. It doesn't say it can't tell which story was the front-page one. And it doesn't note that the question asks about 'engineers', while the conversation is about labor and politics, not engineering topics."
+  },
+  {
+   "tech": "IPsec",
+   "headline": "IPsec cited as the cautionary example, not the fix",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "Overall the answer is on topic and mostly backed, but it has three weak spots.\n\n1. **Only 2 of 7 threads are covered.** The summary says the discussion came from two threads. S5 counts 7 distinct threads, and the evidence covers only 2 of them, but the answer never says the evidence is a partial sample.\n\n2. **One-sided \"counterexample\" framing.** The answer presents IPsec only as the counterexample. It leaves out that E5 praises IPsec's throughput and that E8 has a Tailscale cofounder proposing an IPsec data plane. Also, the thread is titled \"Making Tailscale Faster,\" and the answer paraphrases it as \"why Tailscale is slow.\"\n\n3. **Unexplained stats.** S3 shows 0 mentions in the prior week, but S4 (5.12x the earlier rate) and S7 (first mention on 2026-03-30) show IPsec was mentioned before. The answer doesn't reconcile this. The only caveat it gives (no front-page stories, no press) is accurate, but the real limits above go unmentioned."
+  },
+  {
+   "tech": "KDE",
+   "headline": "AI-native desktop proposal sparks KDE debate at 30",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 3
+   },
+   "notes": "The core story, a rising AI-in-KDE debate around the 30th anniversary, is backed by the evidence. Problems with the answer:\n- **Wrong chronology.** The summary says the story moved from HN to a blog to the press. But E19 (press, 2026-09-18) predates E1 (HN, 2026-09-20), so the press coverage came first.\n- **Unsupported details.** The claims about a 'developer's own blog', 'top-scoring' and 'unusually heavy' press coverage have no support in the evidence.\n- **Missing context.** It leaves out related evidence: the KDE for People initiative calling for an AI ban (E4, E15) and the unrelated KDE goals and Photos app items (E2, E17).\n- **Chatter not addressed.** Most HN comments (E7\u2013E14) are general complaints about Linux desktop reliability, not about the AI debate, and the answer doesn't say so.\n- **No caveats.** The answer states none, for example that it has no thread scores and only headline-level press evidence."
+  },
+  {
+   "tech": "archive.today",
+   "headline": "Spain's block order spikes archive.today discussion",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 4
+   },
+   "notes": "The 'no outside press' statement is backed by S8, but the answer adds details the evidence doesn't contain and doesn't flag them: the 553 points and the ISP-level blocking. It also doesn't mention that E1 is only a headline with no content, or that S4 conflicts with S2 and S3. It wrongly frames the 'Keep Our Servers Running' thread as being about funding archive.today's own servers. Overall it answers the question reasonably, but it overstates specifics."
+  },
+  {
+   "tech": "Rails",
+   "headline": "Rails World 2026 keynote drove a real spike in chatter",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 4,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer invents a score (389 points) and 'front page twice,' neither of which appears in the evidence. It also gets the timing wrong for E2 and E14. It gives no caveats, but it needed them. Most of the evidence is homonym noise: 'off the rails' (E7\u2013E12), road-vs-rails (E9), Sen. Kennedy 'rails against' (E6), guard rails (E15) and payment rails (E16\u2013E19). So S2/S4 mention counts are probably inflated by non-framework uses. The answer should have flagged this before tying the 2.36x rise to Rails World. It also left out E3 (Agents on Rails benchmark), which is on topic. The core link to the Rails World keynote and the DHH AI quote is reasonably backed by E1, E4 and E5."
+  },
+  {
+   "tech": "Project Suncatcher",
+   "headline": "Google's first orbital AI chip test nears launch",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 1
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 3
+   },
+   "notes": "The answer addresses the 'why now' question directly: Google confirmed an orbital test launching October 1 on a SpaceX mission (E2, E11, E13), and HN discussion and press coverage followed. Most of this is well supported. The main problem is the 'front-page HN thread' claim in the answer and in point 0, which S6 (0 front-page stories) contradicts. The answer gives no caveats. Examples it could have flagged: the evidence has little engagement data, S7 shows mentions dating back to May, and most HN items are titles only. Point 3 cites only one item to support a claim about simultaneous coverage by multiple outlets."
+  },
+  {
+   "tech": "Artificial Analysis Intelligence Index",
+   "headline": "New model launches keep citing this score",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main claims are well grounded. The 10-evaluation composite comes from E9, the model-launch cluster from the threads in E3/E4/E6/E10/E12/E13, the thread spread from S5/S6, and the press pickup from E14/S8. Two problems: (1) The answer never mentions that the absolute counts are very small (14 vs 6 mentions), so 'fourfold' sounds more dramatic than the data supports. That caveat is needed and missing. (2) The launch window is 'the past two weeks', but the evidence runs from 2026-09-07 to 09-24 (about 2.5 weeks). Also, the Gemini 3.8 and Qwen 3.8 threads show index mentions but don't clearly show those models being 'scored and compared' on it at launch. These are minor imprecisions."
+  },
+  {
+   "tech": "DBF",
+   "headline": "FoxPro revival thread revives old DBF war stories",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 2
+   },
+   "notes": "The answer overstates its case by saying the spike is 'all fallout from one Hacker News thread'. S5 shows 4 distinct HN threads in the last 7 days. All the evidence posts do come from one thread, but the stats contradict 'all'. The opening line saying DBF has been used by dBase and FoxPro 'since the 1980s' is not in the evidence; it comes from outside knowledge. The answer gives no caveats, even though the base is very small (12 mentions, up from 1), and 'almost 10x' makes a tiny absolute change sound big. The claims about fragility, missing access control and ongoing production use are well supported by E2, E5, E7 and E8."
+  },
+  {
+   "tech": "Nokia",
+   "headline": "Old Nokia phone nostalgia drives a comment surge",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The answer is mostly grounded. Two problems. First, it says the surge is 'mostly because of nostalgia' and that E1 is the biggest driver, with no per-thread engagement data to back either claim. Second, the opening sentence ('Finnish company known for phones, network equipment...') comes from outside knowledge, not the evidence. The answer also gives no caveats: the counts are small (72 mentions across 12 threads), there is only one front-page story in 28 days, and E1\u2013E3 are titles only with no content or scores. It also leaves out E12 (Nokia closing its China research hub), a press item that isn't strictly about AI-RAN or 5G deals."
+  },
+  {
+   "tech": "PeopleSoft",
+   "headline": "FBI breach traced to a PeopleSoft zero-day",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer states the FBI breach as fact, but the evidence frames it as the hackers' own claim: 'Hackers say' in E2\u2013E7 and 'ShinyHunters Claims' in E13. It also gives no caveats about the small sample (15 mentions) or the fact that the 4 press items are nearly duplicate headlines (E10\u2013E12 are identical). The background on what PeopleSoft is comes from outside the evidence. Several citations miss the items that best support their points (E7, E13, E9)."
+  },
+  {
+   "tech": "OpenID Connect",
+   "headline": "OIDC mentions surge, but scattered, not sparked",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "All four cited points are backed by the given evidence and stats. There are a few problems with the answer as a whole:\n\n1. It says there is 'no single triggering story' but never mentions E1, a titled HN submission 'Post-Quantum OpenID Connect' (2026-09-20). E1 could be a candidate trigger even though it never reached the front page (S6 = 0). The answer should have mentioned it or explained why it doesn't count.\n2. 'Unrelated' threads is the answer's own reading; S5 only says the threads are distinct.\n3. The one-sentence definition of OIDC comes from outside knowledge, not from the evidence. It is harmless background, but it is uncited.\n4. The answer lists passkey federation (E2/E3) as a context but doesn't cite those posts in any point.\n\nOn the plus side, the answer is honest that no clear cause shows up in the data, and the zero front-page and zero press stats serve as a reasonable caveat. It does not point out how small the base is: going from 10 to 52 mentions is still low volume."
+  },
+  {
+   "tech": "Grok 4.6",
+   "headline": "Grok 4.7's launch reignited talk of 4.6",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 5
+   },
+   "notes": "The main explanation is well backed. Grok 4.7 launched at the same $2/$6 price (E1, E9, E10), and commenters are using 4.6 as the baseline (E1, E3, E4, E8). The 'burns more tokens' framing is supported by E4 and E9. The claim that 4.6 is 'coding- and chat-focused' is only loosely supported (E5, E7). The answer gives no caveats about how thin the evidence is. All HN posts come from a single thread even though S5 counts 7 threads. The absolute numbers are small (26 mentions). The press signal amounts to 2 headlines (S8). Several points rest on individual anecdotes."
+  },
+  {
+   "tech": "SAML",
+   "headline": "Old \"SAML is a fractal of bad design\" post resurfaces",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 5,
+    "points_proposed": 5,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main explanation (a resubmitted critique hit the front page on 2026-09-22, followed by a debate over SAML vs. JWT/OIDC and complaints about vendor pricing) is well supported by E1, E4, E9, E10, S5 and S6. The 'no news outlets' claim is backed by S8. Problems: the '348 points' figure is invented and appears nowhere in the evidence or stats. The claim that E2 got 'almost no traction' has no data behind it. 'Recurring' cost complaint rests on a single post. The opening definition of SAML (identity providers like Okta/Entra) comes from outside knowledge, though E4/E6 mention Okta and Entra. The caveat that discussion is concentrated in 3 threads (S5) is real and appropriate. Separately, the raw counts (67 vs 2, S2/S3) imply about 33x, not the 15.2x reported in S4; the answer uses S4 correctly as labeled."
+  },
+  {
+   "tech": "Mars Sample Return",
+   "headline": "NASA cancels Mars Sample Return; China presses on",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer is mostly grounded: the cancellation thread (E1, E5\u2013E12) and the Tianwen-3/2028 stories (E2\u2013E4, E10, E12) explain why it's being discussed now. Problems: the '450 points' figure isn't in any item; the China stories came before the 7-day window rather than 'the same week'; and the 10.5x figure is wrongly presented as the 0\u219216 jump. There's also a tension in the data itself: S3 reports 0 mentions in the prior 7 days, yet E2 (09-12) likely falls in that window. The caveat that most of the volume comes from one thread is accurate, but it is cut off. The opening definition of sample return is general background, not drawn from the evidence."
+  },
+  {
+   "tech": "dBASE",
+   "headline": "FoxPro revival thread drags dBASE along",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 2,
+    "quotes_verified": 2
+   },
+   "notes": "The main answer attributes the spike to 'a single Hacker News thread', but S5 shows 6 distinct threads in the last 7 days. The sample only shows one of them, so the single-thread explanation is an overreach, and the answer should have flagged that the evidence sample may not represent all the mentions. The opening background on dBASE (1980s\u201390s DOS apps, the .DBF format, being overtaken by SQL) comes mostly from outside knowledge. Only fragments of it appear in the evidence (E7 on dBase III in the late 1980s, E4/E5 on DBF files). The small-count caveat is appropriate. The claim that dBASE was Access's ancestor contradicts E4."
+  },
+  {
+   "tech": "Claude Opus 5.5",
+   "headline": "Claude Opus 5.5 launch drives HN and press coverage",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 5
+   },
+   "notes": "The answer does address why people are talking about the model now: the launch, the jump in mentions, and press coverage of cost and comparisons. Some claims go beyond the evidence:\n- 'Flagship model aimed at coding and agentic work' has no support in the given material.\n- 'Front page' status is not shown by any item; no points or rankings are given.\n- The release date is inferred from HN post dates, not stated anywhere.\n- The answer gives no caveats. It should have mentioned that developer sentiment rests on essentially one enthusiastic comment (E12), with E13 still testing. It also should have flagged that the raw counts in S2/S3 (about 3.8x) don't match the 1.99x rate in S4.\n- The press claims are backed only by headlines, with no article text."
+  },
+  {
+   "tech": "bcachefs",
+   "headline": "A benchmark thread reignited bcachefs's kernel-split debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The overall story fits the evidence: most of the posts come from the benchmark thread, and that thread turned into a rehash of the kernel-split conflict. Problems:\n(1) The summary text uses outside background that no evidence item supports: bcachefs being a copy-on-write filesystem 'similar to btrfs and ZFS', and the removal happening 'earlier this year'. None of the E items dates the ejection.\n(2) 'Nearly doubled week over week' contradicts S2/S3 (22 vs 16, about +38%).\n(3) 'Hit the front page' is not backed by any cited item.\n(4) The caveats miss the real limits of this data:\n- The week-over-week rise is small.\n- There were 0 press headlines (S8).\n- Only one front-page story in 28 days.\n- The sample is only 4 threads, most of it from one thread.\n- The 11.33x 'surging' signal and the modest 7-day change don't match, and the answer never explains why.\nThe answer text is also cut off partway through the fourth point."
+  },
+  {
+   "tech": "KLAC",
+   "headline": "KLAC mentions rise amid Linux gaming debate",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 2,
+    "quotes_verified": 2
+   },
+   "notes": "The answer defines KLAC correctly and describes the discussion accurately. It is honest that all the supplied comments come from one thread, even though S5 counts 3 threads. On 'why now', it shows that mentions surged but doesn't name what started it. The evidence doesn't identify one clearly either (the thread title suggests an Apple-related post), so it's reasonable not to guess. It could have said outright that the cause is unclear. Point 2 gives E1 the security-tradeoff framing, which actually comes from E7 and E8."
+  },
+  {
+   "tech": "CRT",
+   "headline": "CRT chatter spikes, but no single trigger",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer's main conclusion, that there was no single trigger, fits the evidence: the mentions are scattered, S6 shows 0 front-page stories, and the E1 name collision is correctly flagged. Weaknesses: (1) The 'old Unix terminals' claim cites E4 and E6 instead of E2/E3. (2) Calling the E4 mention nostalgic is a stretch. (3) The AirPods thread is called 'long' based on only three comments. (4) The answer doesn't mention that S4 (4.46x) doesn't match the 9\u219267 jump (about 7.4x). (5) It doesn't say that only 9 of the 67 mentions were shown as evidence, so the explanation of the spike is inferred from a sample. The Homebrew mention (E5) in the summary is backed by the evidence even though no point cites it."
+  },
+  {
+   "tech": "GLM-5.3 Flash",
+   "headline": "New cheap GLM flash model tested for coding agents",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 4
+   },
+   "notes": "The answer leaves out a key trend. HN mentions fell from 19 in the prior 7 days to 8 in the last 7 days (S2, S3), even though S4 puts the level at 3.31x the earlier rate. Saying cost comparisons are 'driving comment activity' ignores this week-over-week drop, and that matters for a 'why now' question. The answer also claims engineers benchmark it against Kimi K3, but that comparison probably refers to MiMo (E4), not GLM. 'Zhipu' does not appear in the evidence, which only says Z.ai. The answer misses other signals in the evidence: local/self-hosting interest (E9, E10), Z.ai plan economics and slow speed (E11), and benchmark or cyber-capability discussion (E1, E2). It gives no caveats: it does not note the falling mention count, the small sample, or that the evidence is HN-only."
+  },
+  {
+   "tech": "GPT-5.6 Luna",
+   "headline": "GPT-6 launch turns 5.6 Luna into the comparison point",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 2
+   },
+   "notes": "The main answer contradicts itself and the stats. It says mentions were 'mostly in one big thread,' but S5 counts 18 distinct threads and point 2 says the mentions were spread out. The core explanation holds up: GPT-6 Luna launched, it is half the price (E5, E6), and people are comparing it with 5.6 Luna on price and coding benchmarks (E3, E6). The 'cheap fast-tier' description fits the pricing in E6. The claim that people are not discussing 5.6 Luna 'on its own merits' goes too far, because E7 and E9 give first-hand opinions of 5.6 Luna itself. The answer gives no caveats. It should have said there were 0 front-page stories and 0 press headlines (S6, S8), that the evidence is HN-only, and that most quoted posts come from one thread. The claim of heavy engagement in point 0 has no support."
+  },
+  {
+   "tech": "OMP",
+   "headline": "Coding orchestrator OMP spikes amid ToS debate",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 4
+   },
+   "notes": "The cited points hold up, but the answer's summary text goes beyond the evidence in several places:\n(1) 'Mostly from a single sprawling HN thread': S5 shows 12 distinct threads. Only 4 of the 9 HN evidence posts (E2\u2013E5) come from the Sol/Luna thread; the others come from the AX thread, the AGENTS.md thread and a standalone post.\n(2) 'Commenters debated' the ToS issue: only one commenter (E2) raises it, and there is no back-and-forth.\n(3) 'Google's Pi agent extensions ecosystem': the evidence doesn't back this. E7\u2013E9 appear in a thread about Google's AX orchestrator, but pi is linked to earendil-works repos (E8), not to Google.\n(4) The press caveat is a real and useful limit of this data, since E10\u2013E14 are all about AI supply-chain planning conferences. But 'Belgian' comes from outside knowledge, and 'every headline' covers 25 headlines (S8) while only 5 are shown.\n(5) The answer never mentions the usage and cost-tracking discussion (E3) or the local-model and oh-my-pi context (E6), both of which help explain the current interest."
+  },
+  {
+   "tech": "Agent Substrate",
+   "headline": "Google's AX orchestrator thread pulls in Agent Substrate",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The description of Agent Substrate (Kubernetes-based, sandboxing, credential isolation, actor model) is backed by E6, E7, E9 and E3. The causal claim that attention jumped because AX launched is weaker. The press launch (E10, 2026-09-16) came before the AX thread comments (09-20/21), so Agent Substrate's own launch may be part of the driver, not a side note. The answer calls E6 a separate post, but it sits in the AX thread. The answer never cites the stats that would back 'attention jumped': 14 mentions vs 0 the week before (S2/S3), about 12x its earlier rate (S4), and 4 distinct threads (S5). It also doesn't mention the limits: no front-page stories (S6), only one press headline (S8), and mentions concentrated in a single thread. A first-mention date of 2026-05-23 (S7) doesn't fit well with the September evidence and zero mentions the week before. The answer states no caveats."
+  },
+  {
+   "tech": "HBM",
+   "headline": "HBM mentions surge amid supply crunch and price coverage",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "1. The numbers don't match: the answer writes 'from 11 to 72 (5.3x)', but 72/11 is about 6.5x. S4's 5.3x is measured against the term's 'own earlier rate', not the prior week, so presenting it as that ratio is misleading.\n2. 'Shifting factory capacity to HBM4 production' mixes two sources. E11 and E13 say capacity is shifting to HBM in general; HBM4 only appears in the E9/E10 thread title.\n3. 'No single post went viral' is backed by S6 (0 front-page stories).\n4. The answer gives no caveats about the limits of this evidence:\n   - Several of the counted mentions only mention HBM in passing (E3, E6, E7, E8).\n   - E14 and E15 are the same headline twice.\n   - Only a handful of the 52 headlines were actually sampled.\n   - It never flags the ratio mismatch in note 1.\n5. The one-line definition of HBM is background knowledge, not something in the evidence, but it's harmless."
+  },
+  {
+   "tech": "Strands",
+   "headline": "Strands Harness debut sparks cost and benchmark debate",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The summary is well grounded. E12 covers the AWS debut, E2 and E3 the token-cost claims, E10 the benchmark-fairness doubts (a saturated benchmark and unreported significance), and E8, E9 and E11 the Pi comparisons. Calling Strands a toolkit for agents is reasonably supported by E12 plus the mention of a Strands SDK in E9. The answer gives no caveats, though real limits exist. Several matched posts use 'strands' in unrelated senses (E4, E5, E6), and E7 is only a passing mention, so the 30-mention count in S2 may include noise. The cost claims (28% and 77%) come from promotional submissions, not independent verification. There are only 2 press headlines (S8). The answer should have said that the mention counts include keyword false positives."
+  },
+  {
+   "tech": "GPT-5.6 Terra",
+   "headline": "GPT-6 launch sparks talk of retiring Terra",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer addresses the question directly, and most claims are traceable to the evidence. The HN comments about GPT-6 Sol and Luna (E8\u2013E11) and the Opus 5.5 thread (E6\u2013E7) support the story of a launch followed by comparison and retirement talk. Still, saying mentions jumped 'mostly because' of the GPT-6 launch is a causal inference. The stats don't break down the source of the counts.\n\nThe main missing caveat is name collision. Several evidence items use 'Terra' for unrelated things: Terra Fusion (E2, an HN post), Terra Industries (E12\u2013E14), and Terra Drone (E15). These likely inflate the HN mention count (S2) and the press-headline count (S8, 12 headlines). The answer never says the surge figures may include such noise.\n\nPoint 2 overreaches: 'Asteroid' comes from the uncited E3, and 'recurring' is based on very few posts. The answer does fairly flag the retirement as 'reports', matching E7's 'allegedly'. E8 states the discontinuation more firmly than E7 does."
+  },
+  {
+   "tech": "Obscura",
+   "headline": "VPN launch post sparks trust-model debate on HN",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer gives no caveats. The main one it misses is a name collision: E2 and E3 refer to Obscura, a headless browser for agents, not the VPN. Some of the 37 mentions and 4 threads may therefore come from the other product, which weakens the claim that the VPN launch drove 'almost all' activity. The answer also doesn't mention that S7 (first mention 2026-03-31) shows the name appeared months earlier. Several claims depend on evidence that wasn't cited (E5/E9 for the founder replies, E14 for the rewards program). The overall story fits the evidence as a whole, but the citations are loose."
+  },
+  {
+   "tech": "Kev",
+   "headline": "Tiny Jev-style decision model launches, spawns quick clones",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 5
+   },
+   "notes": "The core story is supported: Kev is a tiny Jev-like decision model family on Qwen3.5, open-sourced at jaredpalmer/kev (E1, E13), with mentions surging (S2\u2013S5). The chronology is wrong, though. The answer says the launch was 'immediately followed by' variants, but E3 and E4 (09-19) predate E1 and E13 (09-21). They may be independent same-name projects rather than responses to the launch. The answer gives no caveats. It does not note that some 'Kev' matches are noise: E5 is a YouTube URL fragment and E9 uses KEV in its security sense (CVE\u2192KEV), which could inflate the mention counts. It also does not address S7, which puts the first mention at 2026-04-11, well before the September launch."
+  },
+  {
+   "tech": "Apple Intelligence",
+   "headline": "iOS 27 makes Apple Intelligence impossible to fully disable",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main thrust is backed by the evidence: the iOS/macOS 27 rollout, the missing off switch, storage complaints and the OpenAI/ChatGPT news. Several problems: (1) the answer says both the off-switch and storage stories sparked 'front-page HN threads', but S6 only counts 2 front-page stories without naming them, and the storage items are press-only. (2) Point 3 mislabels the 5.4x baseline multiplier as week-over-week, when S2/S3 show about 2x. (3) The opening definition of Apple Intelligence (writing tools, Siri upgrades, photo/text features) comes from outside knowledge, not the evidence. (4) 'Barely used' slightly overstates E17/E18. (5) No caveats are given, for example that most of the storage and OpenAI signal comes from press rather than engineer discussion, or that E12 disputes some claims in the 'I said no' thread. The answer also misses supporting HN context: E5, E6 and E13 back the disable theme more strongly than the cited items for the 'top story' claim."
+  },
+  {
+   "tech": "Grok Bot",
+   "headline": "Grok Bot rises as reference point in agent debates",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 4,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 3
+   },
+   "notes": "The answer calls Grok Bot 'xAI's' product, but the evidence only says SpaceXAI, so that detail comes from outside the evidence. It leaves out the clearest engineer-specific signal: several Show HN projects building on or cloning Grok Bot (E1\u2013E4: GBDL, Linubot, Errand, BotOps). Its only caveat is 'no single event fully explains the jump'. It never names the real limits: the sample is small (17 mentions), the key quota claim rests on one speculative comment, and the press items are just headlines. The claims also consistently go beyond what the cited items show ('repeatedly', 'users', 'centered', 'nearly doubled')."
+  },
+  {
+   "tech": "Snapdragon",
+   "headline": "Qualcomm's Linux support for Snapdragon X2 laptops",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 6
+   },
+   "notes": "The main story is well supported: the Linux-on-Snapdragon-X2 announcement plus Snapdragon Summit press coverage. There are two factual problems. First, the 615-point HN score does not appear anywhere in the evidence or stats, so it looks fabricated. Second, the answer calls the 5.41x figure week-over-week, but the raw counts (42 vs 13) give about 3.2x. The answer gives no caveats. It should have noted that there is only one front-page story (S6), that the multiplier is measured against a baseline other than the prior week, and that the sample of comments is small. It also leaves out the separate Steam Frame discussion (E7\u2013E9) that added to Snapdragon mentions in the earlier week."
+  },
+  {
+   "tech": "GNOME",
+   "headline": "GNOME 51 release drives a mention surge",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 3
+   },
+   "notes": "Each point is backed by the items it cites. The main claim that mentions jumped 'mainly because' of GNOME 51 is an inference, though. The evidence shows three release posts, but it does not attribute the 168 mentions to them. Much of the sample (E7\u2013E14) is passing GNOME mentions in unrelated threads about Android/AOSP and 'I said no and Apple said yes', which points to incidental discussion as a major share of the volume. The answer does not mention these threads or E5 (a GNOME LLM policy post). Its only caveat is that volume is spread across threads. It should also say that the cause is inferred and that many mentions are incidental. The 4.3x figure in S4 and the ~2.85x week-over-week rise are not reconciled. The line 'used by many Linux distributions' is background knowledge, not something the evidence says."
+  },
+  {
+   "tech": "Ax",
+   "headline": "Google's agent orchestrator Ax sparks a front-page debate",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 1
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 3
+   },
+   "notes": "The main story is well supported by the thread comments: Google's Ax orchestrator launched, people argued over whether it's really easy to use or just Kubernetes, and a co-creator clarified what it is (E1, E3, E8\u2013E14). The answer has no caveats, though. It never says the stats can't tell us which story reached the front page. It also doesn't mention that the name 'Ax' is ambiguous: E2, E4 and E5 use AX to mean 'agent experience' or refer to unrelated tools, E7 uses 'ax' as an ordinary word, and E15 and E16 are Wi-Fi router listings. Point 3 makes a claim about relative traction that no measurement given here supports."
+  },
+  {
+   "tech": "MiMo",
+   "headline": "Xiaomi's open MiMo v2.6 launch drives a spike",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The answer responds directly to the question, and most of its claims are backed by E4, E6, E7, E11, E14, E16 and E17 plus the stats. The main problem is a made-up engagement figure: 'over 1,100 points' does not appear anywhere in the evidence. It also calls the dashboard post a follow-up when it came five days earlier. It gives no caveats. In particular, it doesn't mention that the GDELT set contains off-topic MIMO antenna/RF headlines (E15, E18), so the press and mention counts may be inflated. It also doesn't say that the HN evidence is mostly titles and a few comments from Claude and GPT launch threads."
+  },
+  {
+   "tech": "Copilot Runtime",
+   "headline": "Microsoft's agentic Rust rewrite of Copilot Runtime",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "Core explanation is supported by the titles in E1\u2013E6, E8 and E9 (Rust migration, done agentically with Copilot, about $120K), repeated HN submissions, and quick press pickup (S9). Problems: (1) The opening definition of Copilot Runtime as 'the backend service that runs GitHub Copilot's AI code-completion requests' appears in no evidence item and comes from outside knowledge. (2) 'Microsoft published a writeup' is only implied by a title; the evidence has no post body. (3) 'Jumped sharply week over week' is contradicted by S2/S3 (5 vs 4). (4) Point 1 cites the wrong press item (E8 instead of E9). (5) The answer doesn't mention that the stats conflict (S3 shows prior-week mentions while S7/S1 say the topic first appeared on 2026-09-17), that the evidence is titles only, or that E7 is an unrelated thread about Microsoft and AI scraping. The 'small base' and 'no front-page' remarks are real limits, but the overall caveating is incomplete and partly misleading."
+  },
+  {
+   "tech": "Disney+",
+   "headline": "Disney+ ad terms and price hikes draw attention",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 3,
+    "quotes_proposed": 2,
+    "quotes_verified": 2
+   },
+   "notes": "The answer explains the spike (ads-agreement story, then price hikes) and is mostly well grounded. It gives no caveats, though several are warranted: (1) E11 argues the ads story is overblown, saying it only covers embedded ads in live content and promotions for Disney+'s own tiers. (2) Only one story reached the front page in 28 days (S6). (3) Many of the 32 press headlines (S8) have nothing to do with ads or prices (E12, E14\u2013E16), so press coverage doesn't directly confirm the HN themes. (4) HN mentions are standing in for 'engineers' without saying so. Point 2 should have cited E3 for the HN side. The opening definition of Disney+ comes from general knowledge, not the evidence, though it's harmless."
+  },
+  {
+   "tech": "Snapdragon X2",
+   "headline": "Qualcomm's Linux announcement and new Surface launch",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The main story (Qualcomm Linux support plus the Surface X2 Plus launch) is well supported by E1, E3\u2013E6, E13, and E15\u2013E19. The answer gives no caveats, though real ones exist. Several retrieved items (E7\u2013E10) match 'x2' by accident and have nothing to do with Snapdragon, so the mention counts in S2/S4 may be inflated. HN reaction was also skeptical (E12, E14, E16), which the answer leaves out. The front-page claim is not tied to the cited evidence, and the 5.56x multiplier is mislabeled as week over week (the raw week-over-week ratio is 4.8x)."
+  },
+  {
+   "tech": "Solaris",
+   "headline": "Solaris talk is Sun nostalgia, not new news",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 3
+   },
+   "notes": "The overall story (a surge driven by nostalgic comments in the 'What Sun got wrong' thread, not by news) broadly fits the evidence. It overstates in three places:\n- It says the thread is the 'bulk' of the activity, though mentions are spread across 15 threads, including Android and Apple threads.\n- It says E1 and E2 got 'minimal points' and 'low engagement', but no engagement data was given.\n- The opening description of Solaris (Sun, SPARC/x86, Oracle) relies partly on outside knowledge, though E2 and E7 back some of it.\n\nThe answer gives no caveats. It should have said that per-story engagement numbers are missing and that the 79 mentions come from a small sample of 15 threads."
+  },
+  {
+   "tech": "Siri",
+   "headline": "Apple ships new Siri AI, gets mixed reception fast",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 8,
+    "quotes_verified": 5
+   },
+   "notes": "The answer explains the attention through several stories in the same week (the OS 27 release in E5/E6, swap code, settlement, OpenAI admission), and the evidence backs that. It rightly flags that HN mentions dipped despite the 'surging' label. Its main overstatements: 'top HN story' (no ranking data), 'press spiked' (no baseline) and 'privacy settlement' (the settlement headline doesn't say privacy). The answer text is cut off at the end. It doesn't address 'engineers' specifically, but HN is a reasonable stand-in."
+  },
+  {
+   "tech": "GPT-6 Sol",
+   "headline": "GPT-6 Sol ships, triggers daily-driver comparisons",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 4
+   },
+   "notes": "The answer states no caveats. The evidence has a clear name-collision problem: E3 (a macOS music player called Sol) and E15, E17\u2013E19 (Solana/SOL crypto headlines) are unrelated. That likely inflates the mention counts in S2\u2013S5 and the press count in S8, and the answer should have flagged it. Several items (E2, E6\u2013E8, E11) are about GPT-5.6 Sol or Astra, not GPT-6 Sol. The body says the model 'appeared in OpenAI's API in early September', but E5 is dated Sept 11, which is mid-September. The 'tripled week over week' claim misreads S4 against S2/S3."
+  },
+  {
+   "tech": "Step 5",
+   "headline": "StepFun's Step 5 Preview model debuts on HN",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The summary's facts are supported by the evidence: the 600B/27B mixture-of-experts design, 1M-token context, vision input and Oct 15 open-weights date (E4, E11), and the first mention on 2026-09-19 (S7). The answer correctly leaves out the unrelated 'step 5' noise (E7\u2013E9, generic numbered-step lists), which may account for part of the mention count. E5 says 'video input' while E11 says 'vision input'; this is a minor inconsistency the answer doesn't mention. The caveats are cut off after 'Volume is small (' but that first caveat names a real limit (7 mentions this week, 1 the week before). The main problems are overgeneralizing: point 0 claims 'detailed technical discussion' and point 1 claims 'comparison to Western frontier models', both from thin or uncited evidence."
+  },
+  {
+   "tech": "Foremerge",
+   "headline": "Show HN launch sparks first real discussion",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The main answer is mostly backed by the evidence. The description of what the tool does comes from E2, E3 and E7. The launch date comes from E1. The mention jump comes from S2\u2013S4. The caveat that the only press hit is a GitHub repo page is correct per E10 and S8. Two problems: the '45 points' figure is made up, and GPTree is wrongly called 'another company' when it is the creator's own. The caveats are real but incomplete. The answer does not mention that almost all of the evidence (E2\u2013E9) appears to be the creator's own comments in a single thread. It also does not mention that 10 mentions is a small absolute number, or that S7 records a first mention on 2026-08-28, before the launch, which the answer doesn't explain."
+  },
+  {
+   "tech": "Fearless SIMD",
+   "headline": "Fearless SIMD reaches v1.0, draws HN attention",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The evidence supports the main explanation: the v1.0 release in the week of 09-22 to 09-24, several HN submissions, and comments from maintainers of other crates who adopted it (E8, E10, E11). Citations are weak in several places: E2, E10 and E6 back claims but are not cited. The claim that the resubmissions drove 'most of the discussion' is overstated. The answer's caveats are real limits of this data: attention was small in absolute terms, with no front-page stories and no press coverage. It also correctly separates out unrelated uses of the word 'fearless'. One oddity in the data: S4 gives 8.5x, but S2/S3 (25 vs 1) would imply about 25x. S4 probably uses a different baseline, and the answer does not rely on it."
+  },
+  {
+   "tech": "Apple A20 Pro",
+   "headline": "A20 Pro comparisons spike as Qualcomm launches rival chip",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 3,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 3
+   },
+   "notes": "The answer's main causal claim is that attention jumped this week mainly because of Qualcomm's 2026-09-23 launch. The evidence only partly supports that. The Qualcomm-driven items (E16\u2013E19) are all press headlines. The engineer discussion on HN starts earlier: the iPhone 18 Pro launch thread on 09-09 (E13, E14) and Geekbench posts from 09-10 to 09-15 (E1\u2013E3, E5, E6). The answer leaves out the iPhone 18 Pro launch as a likely driver. The stats also cut against the 'jump this week' framing: HN mentions were 16 this week versus 15 the week before (S2/S3), even though S4 reports 10.91x against an earlier baseline. The answer turns S4 into a week-over-week figure, which is wrong. 'No single viral post' is supported by S6 (0 front-page stories) and S5. The answer gives no caveats. It should have flagged the flat week-over-week counts, the gap between press and HN signals, and the difference between S4's baseline and the prior week."
+  },
+  {
+   "tech": "Omarchy",
+   "headline": "DigitalOcean's $3M sponsorship sparks an Omarchy backlash",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 6
+   },
+   "notes": "The overall story (the DigitalOcean patronage, then HN backlash, then boycott press, plus the Asahi/AI-driver side thread in E10\u2013E14) is reasonably grounded, and there is enough support to answer the question.\n\nSome content isn't in the evidence:\n- The summary's description of Omarchy as an 'Arch Linux + Hyprland' setup: no evidence item mentions Arch or Hyprland.\n- 'DHH's politics' is only hinted at: E10 mentions political polarization and E17 mentions 'alleged ties'.\n\nThe answer ignores useful items:\n- S4 (5.63x its own earlier rate) and S1 (surging) would have supported the claim that attention spiked better than the week-over-week figure did.\n- E7 (the token donation) and E18 (the agent-first AI GPU driver press story) are also left out.\n\nThe answer gives no caveats. It should have noted:\n- The HN evidence is mostly bare titles with no scores or comment counts.\n- The press coverage is thin: S8 reports 5 headlines, and E17 is a Digg item.\n- It's unclear whether the ads criticism in E8 is related to the deal at all."
+  },
+  {
+   "tech": "Claudisms",
+   "headline": "Opus 5.5 launch reignites mockery of Claude's writing tics",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 4
+   },
+   "notes": "The headline 'nearly 10x this week' conflates S4 with S2/S3; the actual weekly rise shown is about 2.5x. The definition's 'hedge-then-praise structures' has no support in the evidence, while 'bury the point in a pile of words' matches E7. The answer gives no caveats, even though S6 (0 front-page stories) and S8 (0 press headlines) show this is a niche discussion on HN only, and the evidence is anecdotal comments. Uncited posts point to other drivers the answer leaves out: two 'I'm sick of Claudisms' posts (E1/E4) and the E5 style patch."
+  },
+  {
+   "tech": "BERT",
+   "headline": "Jev comparisons bring BERT back into discussion",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 2,
+    "quotes_verified": 2
+   },
+   "notes": "The answer explains the 'why' well: Jev's launch set off comparisons with BERT classifiers (E4-E9) and a debate over hosted service versus self-maintained models (E7, E3). No caveats are given, though. Almost all the evidence (E4-E9) comes from one thread on one day (2026-09-19), so the rise may reflect a single discussion rather than broad interest. S4 (8.31x vs. earlier rate) is not addressed and doesn't obviously fit the 26 to 40 week-over-week change (about 1.5x). The opening definition ('AI model used to understand and classify text') comes from general knowledge, though E7 and E9 loosely support it. The answer says 'recent discussion', but it doesn't name the Jev launch itself (E3 thread 'Introducing System One Models and Jev') as the trigger. Otherwise the claims are grounded."
+  },
+  {
+   "tech": "FoxPro",
+   "headline": "FoxPro revival story draws renewed Hacker News attention",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 0,
+    "unsupported": 1
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The overall story holds up: the stats show a surge (S1\u2013S5), and the evidence shows it comes from the Sept 22 revival story and its thread (E1\u2013E9). The 479-point figure has no source in the material and looks made up. The opening definition of FoxPro is mostly background knowledge, though E2 and E8 loosely back it. The answer gives no caveats. It should have said that all the activity comes from one HN thread and one front-page story (S6), that there were no press headlines (S8), and that the comments are a small sample of anecdotes."
+  },
+  {
+   "tech": "GLM 5.3",
+   "headline": "GLM 5.3 gains mentions around hosting and user comparisons",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The evidence backs the answer well. It points to the Mistral hosting posts (E2, E3) as a likely trigger, backs the comparison discussion with E5\u2013E12, and correctly says there were no press headlines (S8). The caveat that attention rose without a single clear cause is appropriate: S6 shows no front-page stories, and the mentions are spread across threads about other models. One small gap: the answer doesn't note that the week-over-week rise (38 to 45) is modest compared with the 7.03x longer-term multiple. So the surge seems to have started before this week, which would make the Mistral posts less clearly the cause. It could also have used E1 and E4 (benchmark and red-team posts) as further reasons for the discussion."
+  },
+  {
+   "tech": "OpenAI Agents API",
+   "headline": "Security reports lift attention around OpenAI agents",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer's opening definition, that the API is 'a developer interface for building software that uses AI agents', comes from outside knowledge. No evidence item supports it. The caveat that the reports don't show the API itself was involved is appropriate. Nearly all the evidence (E1, E3\u2013E5, E7\u2013E19) is about 'OpenAI agents' incidents, not the API product. Only E2 and E6 name the API, and they are bare titles. The answer's framing of the attention as tied to hacking reports fits the evidence. It doesn't use the 'surging' status (S1) or the 9.16x rate (S4), and it doesn't mention the RubyGems or Australian government incidents, which make up much of the evidence. Point 3 invents a TechCrunch source, and point 2 slightly overstates what E5 alone shows."
+  },
+  {
+   "tech": "F-Droid",
+   "headline": "F-Droid 2.0 draws HN discussion and press coverage",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "The answer's core claim is well supported: the F-Droid 2.0 announcement lines up with the HN story (E1), several press headlines on 09-24/25 (E14\u2013E18) and the jump in mentions. The Ars Technica attribution goes beyond the evidence. The answer gives no caveats, even though the evidence has real limits worth stating. First, the mention count may include false matches: E3 (Droid ASC) and E5 (DROID file identification) are not about F-Droid. Second, many HN items are only titles or passing mentions in unrelated threads (E6\u2013E13). Third, the answer leaves out other relevant angles, such as E17 (F-Droid defying Google's developer crackdown) and the GrapheneOS criticism of F-Droid's implementation (E7)."
+  },
+  {
+   "tech": "Meta VR Glasses",
+   "headline": "Meta unveiled new lightweight VR glasses at Connect",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 6
+   },
+   "notes": "The answer correctly says the launch explains the timing: S1 status 'new', S3 zero prior mentions, S7 first mention 2026-09-23, and E9 names Connect 2026. Problems: (1) 'a single HN launch thread pulled in the bulk of the discussion' isn't shown by S5/S6. (2) 'hands-on impressions within a day' conflicts with the evidence dates, which are 2 days apart. (3) The engineer angle (E5, Unity day-one support) is left out. (4) The answer gives no caveats, even though counts are small (9 mentions, 6 threads) and most evidence is titles only. Describing the glasses as 'headsets shaped like glasses' is not directly supported, though E10 calls them 'micro VR glasses'."
+  },
+  {
+   "tech": "System One",
+   "headline": "TypeSafe AI's System One model launch draws HN buzz",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The core story is well supported: the product definition (E7, E8, E15) and the 2026-09-15 launch (E1, S7). The answer overstates in three places. First, it says the single launch post drove 'almost all the week's discussion', but in the last 7 days most activity is in separate follow-on threads (E2\u2013E6, S5=7). Second, 'press picked it up the same day' rests on E16, which is the company's own blog appearing in GDELT; the independent press piece (E15) came 6 days later. Third, S2 against S3 (8 vs 6) does not show a sharp week-over-week jump. The answer also gives no caveats. It should have noted the very small counts (8 mentions, 1 front-page story, 1 press headline), that the prior-week window includes the launch day, and that the first-week data comes almost entirely from HN."
+  },
+  {
+   "tech": "Gemini 3.8 Flash",
+   "headline": "Cheap Flash model rides Enigma thread, new TTS launch",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 5,
+    "points_proposed": 5,
+    "quotes_proposed": 8,
+    "quotes_verified": 6
+   },
+   "notes": "The answer's summary misreads E7. It says Gemini 3.8 Flash was 'one of several models that independently solved' the Enigma cipher. In E7 the commenter admits they pasted the already-decrypted text ('I pasted non-cyphered text'), so Qwen, GPT Sol and Fable only decoded plaintext. Only Gemini 3.8 Flash in Antigravity actually solved the ciphertext (E6/E9), and the Opus run was still going. 'Picked up attention this week' also conflicts with S2/S3: mentions fell from 17 to 12 week over week, even though S4 shows 13x the model's earlier baseline. Qwen as a comparison target isn't really supported, since it appears only in the mistaken E7 run. The answer gives no caveats: nothing about the small evidence sample compared with the 39 headlines and 12 mentions, the posts possibly coming from one commenter, or the falling week-over-week count. The descriptive framing ('Google's fast, low-cost model... aimed at coding') is only loosely supported by uncited items."
+  },
+  {
+   "tech": "Meta VR",
+   "headline": "Meta VR glasses announcement draws HN and press attention",
+   "point_verdicts": {
+    "supported": 4,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 3,
+    "quotes_verified": 3
+   },
+   "notes": "Every point is backed by the evidence it cites. The framing that the product was announced on September 23\u201324 and then covered by the press matches E1\u2013E5 and E10\u2013E14. The opening description of Meta VR as a consumer platform that runs third-party apps comes from E6, a single HN comment, not an official source, and the answer doesn't say so. The answer gives no caveats, though the evidence has real limits. The counts are small (10 mentions in 6 threads, and only 1 front-page story). Most HN evidence is bare titles with little engineering discussion, apart from E6\u2013E8. The first HN mention (S7) is on 2026-09-04, weeks before the announcement, and the answer doesn't explain it. The answer also says little about why engineers in particular are interested; Unity support in E5 and the systems comment in E6 are the only direct signals."
+  },
+  {
+   "tech": "Claudish",
+   "headline": "\"Claudish\" spikes as slang for AI writing tics, not a tool",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 4
+   },
+   "notes": "The answer misreports the size of the jump: '11x (32 vs 11)' presents a ~2.9x change as 11x by mixing S2/S3 with S4. The claim that the rise was 'driven mainly' by the Opus 5.5 and Grok 4.7 threads is only loosely supported: 6 of 9 evidence posts come from those threads, but 17 threads were active and the rest aren't shown. The answer leaves out other likely drivers that the evidence does show: the recurring 'talk in Claudish' joke meme (E2), the Show HN style patch (E1), and people saying humans are picking up the style (E4, E6). It gives no caveats, even though the evidence is HN-only (a small sample of 9 posts) and S6 and S8 show no front-page stories or press coverage."
+  },
+  {
+   "tech": "JevBench",
+   "headline": "Show HN benchmark launch turns into legitimacy debate",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The answer explains the timing well: 0 mentions the week before and 9 in the last 7 days (S3/S2), first mention on 2026-09-21 (S7), then the Show HN launch. Problems:\n- It never names the limits of the evidence: HN is the only source, there are 0 press headlines (S8), the sample is small (9 mentions across 7 threads), and nothing shows the front-page story is the Show HN post.\n- Several citations point to the wrong item: the difficulty critique is in E3, not E6, and the rival-model claim is in E9, not E7.\n- 'Building rival benchmarks' goes beyond the evidence.\n- E8, which shows people actively following the leaderboard, is not used."
+  },
+  {
+   "tech": "ZuckOff",
+   "headline": "Bluetooth app for spotting Meta glasses goes viral",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer explains the spike reasonably well, but it gives no caveats and misses conflicts in the data. (1) The 21x multiplier doesn't match the 3\u219220 counts, which work out to about 6.7x. (2) E18, a press headline dated 09-10, comes before the first observed HN mention on 09-13, which conflicts with S9's '2 days after' framing. (3) The answer names press outlets (Wired, TechRadar, NY Post) that appear nowhere in the evidence, which suggests outside knowledge. (4) The claim that front-page threads drove the jump isn't backed by any point totals in the cited items. The answer also leaves out the downsides raised in the evidence: E14 says the app can't tell whether glasses are recording, and E8 and E12 complain about the website's design and ZuckOff's paid App Store ad placement."
+  },
+  {
+   "tech": "Qwen 3.8 Flash Next",
+   "headline": "Qwen 3.8 Flash Next gains traction in local-LLM threads",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 8,
+    "quotes_verified": 4
+   },
+   "notes": "The answer's claim that mentions are 'up nearly 9x week over week' is a factual error against the stats given: S2 = 12 and S3 = 10, which is about 1.2x week over week. The 8.87x in S4 compares against an unspecified earlier baseline, not the prior week. The answer also includes no caveats. It should have flagged the conflict between S3 and S4, the small absolute count (12 mentions), that everything comes from HN comments, and that press coverage is a single headline. The rest is well grounded: the hardware mentions (RTX 3090s in E1, Mac Studio in E6, GB10 in E3), the MoE description (E3, E9), and the comparisons to DeepSeek and GLM (E4, E5)."
+  },
+  {
+   "tech": "DeepSeek V4.1 Flash",
+   "headline": "DeepSeek V4.1 Flash launched, now a default cheap coding model",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 5,
+    "points_proposed": 5,
+    "quotes_proposed": 7,
+    "quotes_verified": 7
+   },
+   "notes": "The overall story is well grounded: the launch (E1, E2, E19), follow-up technical angles (E3, E4, E16, E17), cheap-daily-driver comments (E8, E9, E13, E14), the OpenAI price war (E15), and sustained volume (S2, S3). However, the answer gives no caveats. Problems:\n- The headline claim that it is 'now a default cheap coding model' overstates the anecdotal comments.\n- 'Switched daily workloads' goes beyond what E9 and E13 say.\n- 'Biggest drivers' is not backed by any engagement data.\n- It ignores contrary evidence: E10 found it more expensive in practice, E11 and E12 say Luna is cheaper or that v4.1 uses more tokens, and E7 raises benchmark concerns.\n- S7 (first mention 2026-05-02) predates the stated early-September launch, which may mean mentions were matched ambiguously or the model was discussed before launch. The answer does not address this.\n- The answer JSON is cut off partway through point 2."
+  },
+  {
+   "tech": "Grok 4.7",
+   "headline": "Grok 4.7 launch sparks HN comparison spree",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The overall story is well supported. S2/S3 show mentions rising from 2 to 32, S1 marks the topic as surging, E16/E18/E19 support the launch on API, Cursor and Grok Build at Grok 4.6 prices for coding and knowledge work, and E6/E13 support the Fable 5.1 comparisons. Unsupported details: the '606-point' release thread has no source in the evidence, and no evidence compares points across posts. Minor inaccuracies: the evidence mostly names the company 'SpaceXAI' (only E11 says XAI), and the split reactions are attributed to one thread when E8 comes from the Opus 5.5 thread. The caveat that the spike reflects launch-day curiosity rather than settled consensus is reasonable given how few, and how mixed, the comments are."
+  },
+  {
+   "tech": "Muse",
+   "headline": "Meta's Muse agent launch draws bugs and backlash",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 5,
+    "points_proposed": 5,
+    "quotes_proposed": 6,
+    "quotes_verified": 5
+   },
+   "notes": "The answer is mostly grounded, but it gives no caveats. It never says that most evidence items are headlines only, with no engagement data. It also leaves out a large engineer-focused thread in the evidence (E7, E8, E10, E12): discussion of the Muse Spark 1.3 model's cheap cache pricing and benchmark results, which bears directly on 'why engineers' are talking about it. Other evidence goes unmentioned too: E18 (whether Muse secretly runs an OpenAI model) and E13 (VM sandbox limits). Three claims overreach: 'single biggest driver', 'trademark dispute' and 'press followed within days'. The description of what Muse does (browse, shop, manage files) is only indirectly supported by E4, E13 and E14."
+  },
+  {
+   "tech": "GPT-6 Luna",
+   "headline": "GPT-6 Luna launch collides with Claude Opus 5.5 debate",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "Mostly supported: the headline claims (launch with Sol on Sep 22-23, landing in the same week as Opus 5.5, and price-war framing) are backed by E1, E4, E5, E15 and E17.\n\nMissing caveat: the answer does not mention that 'Luna' also names an earlier model, GPT-5.6 Luna (E2, E8, E10). The first mention in the window is 2026-04-01 (S7). So some of the mention volume, and the orchestrator/Sonnet discussion, may be about the older model rather than GPT-6 Luna.\n\nPoint 3 mislabels the 8.35x multiplier as week-over-week; the actual week-over-week ratio is 5.42x.\n\nPoint 0's 'top story' claim and point 1's 'against Anthropic' framing go beyond the items they cite."
+  },
+  {
+   "tech": "DeepSeek 4.1",
+   "headline": "Developers praise DeepSeek 4.1 Flash's price and coding chops",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 8,
+    "quotes_verified": 6
+   },
+   "notes": "Stopped early: the output was cut off after point 0 and only one point verdict was recorded. The intended verdicts were: 1 partial (E5 and E8 back the Opus and MiMo thread claims, but the GPT-6 Sol/Luna thread is not cited; E6/E7 exist but were left out), 2 supported (E9 cost/speed, E11 CUDA porting on a non-frontier model), 3 partial (E1/E2 confirm standalone posts, but no engagement data is cited for 'drew little engagement'). Summary issues: 'compared favorably to OpenAI's new models' overstates it, since E6 says Luna is cheaper than DeepSeek 4.1 Flash and E7 is thinking about upgrading. It leaves out E4's technical angle (the Causal Encoder-Decoder technique from the paper as a possible reason frontier labs are catching up) and the 24.89x stat (S4). No-press and no-front-page (S8, S6) are stated as findings, not as limits of the evidence. There is no caveat that this is HN-only and a small sample of comments."
+  },
+  {
+   "tech": "Muse AI Agent",
+   "headline": "Meta's Muse agent launches into a privacy backlash",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 3
+   },
+   "notes": "The answer states causes that the evidence does not establish: it says mentions rose 'because of a launch-week controversy', and it calls Muse a 'shopping/messaging agent', a description no source uses. It leaves out the repeated HN story about Muse calls being made by humans in a call center (E3, E6), which is a main theme of the engineering discussion. It gives no caveats, even though the evidence is only headlines with no comment bodies and the sample of 12 threads is small."
+  },
+  {
+   "tech": "Muse AI",
+   "headline": "Meta's Muse AI agent launch draws swift backlash",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 3
+   },
+   "notes": "The answer covers the main drivers: the Amazon block, privacy, and the OpenAI-model question. It leaves out other signals in the evidence: the surveillance framing (E5), human-staffed calls (E6), the NYT stock reaction (E9), and enthusiastic use reports (E8). The summary says Muse can 'message on a user's behalf', which the evidence does not support; only shopping and marketing uses appear. The answer has no caveats. It should have noted that most evidence is headlines only, that the privacy claim rests on one anecdote, and that S7's June first mention conflicts with calling this a fresh launch."
+  },
+  {
+   "tech": "Muse Spark 1.3",
+   "headline": "Free coding access via OpenCode sparks trial buzz",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 7
+   },
+   "notes": "What holds up: the core story is supported. S2 and S3 show HN mentions going from 6 to 18. E4 identifies Muse Spark 1.3 as the LLM powering Meta's Muse agent. E4, E5 and E7 document free or cheap access through OpenCode, and E4 gives the speed figure.\n\nProblems:\n- **Launch left out:** the answer plays down the product launch as a driver, even though the most active discussion is in the Muse launch thread and press coverage started the same day as the first HN mention (S9 = 0 days).\n- **\"Recurring\" overstated:** speed is presented as a recurring theme when only one post mentions it.\n- **Stats not checked:** S4 says mentions are 19.0x the earlier rate, which doesn't match 18 vs 6 (3x). The answer doesn't notice this.\n- **No caveats:** the answer names no limits of the evidence, such as the small sample (14 threads), anecdotal reports of capability, or benchmarks that come from individual posters.\n- **Truncated input:** the answer JSON was cut off partway through, but the four points were still graded as given."
+  },
+  {
+   "tech": "Gemini 3.8",
+   "headline": "Feature-launch streak and Flash praise drive buzz",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 7,
+    "quotes_verified": 6
+   },
+   "notes": "The answer mostly addresses the 'why'. It misses the main driver suggested by S1/S7 (status 'new', first mention 2026-09-01) and E8 (a 'Gemini 3.8 Flash and 3.8 Flash Cyber' launch thread): the model line itself launched this month. It also doesn't mention that HN mentions in the last 7 days (S2 = 23) are slightly below the prior week (S3 = 26), so 'attention rose' only holds against the older baseline (S4 = 24x). The Flash benchmark stories (E4, E5) are left out. The answer gives no caveats: it doesn't say front-page status can't be tied to specific posts, and it doesn't note the small evidence sample. The 'moved together' claim about press and HN leans on a misread S9."
+  },
+  {
+   "tech": "Typesafe AI",
+   "headline": "Jev launch and $1B funding talk fuel interest",
+   "point_verdicts": {
+    "supported": 5,
+    "partial": 0,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 5,
+    "points_proposed": 5,
+    "quotes_proposed": 6,
+    "quotes_verified": 6
+   },
+   "notes": "All five points are backed by the evidence they cite, and the answer addresses the 'why now' question directly. It has no caveats, though, and leaves out real limits of this evidence. (1) S2 and S3 show HN mentions nearly flat week over week (88 vs 86). The attention is high but no longer rising, which weakens the 'surging/jumped' framing for the most recent week. (2) The 193x/445x figures are company claims, and the launch thread questioned them: E13 calls the benchmark comparison 'apples-to-oranges' and says the claims sound like marketing. (3) E10 reports limits on capability. (4) The funding news is only 'reportedly' (E15), and the answer does keep the 'in talks' hedge. (5) S7 puts the first mention on 2026-03-28, long before the September launch, and the answer never mentions this earlier activity."
+  },
+  {
+   "tech": "Laya",
+   "headline": "Open alternative to Jev sparks debate, Mac ports",
+   "point_verdicts": {
+    "supported": 3,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer gives no caveats, and several were needed. (1) The summary says 'jumped from 25 to 75 (67x its prior rate)'. That is 3x, so the 67x (S4) must use a different baseline, and the answer should have flagged the mismatch. (2) The only press item (E15, from GDELT) is about Articul8's 'Laya' heritage/language AI, which is probably a different product with the same name. Counting it as press pickup, even as the single headline, is questionable. (3) No evidence item includes a score, so the answer cannot say which story reached the front page. (4) Most comment evidence (E8\u2013E14) comes from one thread on 2026-09-19, so the reasons for the surge rest on a narrow sample. The ModernBERT detail is backed by E14, and the 'stand-in for hosted LLMs' framing by E9/E13."
+  },
+  {
+   "tech": "GPT-6",
+   "headline": "GPT-6 Sol and Luna launch sparks comparison frenzy",
+   "point_verdicts": {
+    "supported": 2,
+    "partial": 2,
+    "unsupported": 0
+   },
+   "relevance": 5,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The overall story (Astra, then Sol and Luna launching on 2026-09-22, then the Cyber press reports) matches the evidence dates. There are four problems. (1) The claim that the launch 'immediately became the top HN story' has no support: there is no score or rank data for E1. (2) The Opus 5.5 comparisons are about Astra and come from the Opus launch thread, so the answer misattributes them to the new Sol/Luna models. (3) S4 (40.76x) and S2/S3 (about 1.7x week over week) point in different directions, and the answer leaves that gap unexplained. (4) The answer gives no caveats: it doesn't say that the evidence is mostly titles without engagement metrics, or that the Cyber variant is a press report of an upcoming preview."
+  },
+  {
+   "tech": "Claude Fable 5.1",
+   "headline": "Cipher stunt and Opus 5.5 comparisons pull in mentions",
+   "point_verdicts": {
+    "supported": 1,
+    "partial": 3,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 5,
+    "quotes_verified": 5
+   },
+   "notes": "The answer's main driver, the Opus 5.5 launch prompting comparisons with Fable 5.1, is well supported by E10\u2013E19. There are several problems. (1) The cipher story (E1/E3, 2026-09-13) is presented as this week's spike, but its date falls in the prior week, and no points data backs 'large share'. (2) 'Nearly doubled' misreads S2/S3, which show 1.41x. (3) 'Flagship model' is only indirectly suggested by pricing (E15); no evidence says it outright. (4) There are no caveats. The answer doesn't mention that only 5 of 102 headlines are sampled, that S4 (68.93x vs earlier rate) conflicts with the week-over-week figure, or that the evidence contains other drivers the answer ignores: GPT-6 Astra comparisons (E4, E8, E14), Cognition SWE-2 (E2), and the outage (E13)."
+  },
+  {
+   "tech": "GPT-6 Astra",
+   "headline": "GPT-6 Astra surges on cipher claim and new launches",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 4,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 4,
+    "points_proposed": 4,
+    "quotes_proposed": 4,
+    "quotes_verified": 4
+   },
+   "notes": "The answer addresses the question, but it misses major threads of engineer discussion in the evidence: the Navier-Stokes/Buckmaster training-data controversy (E12-E14) and the AGI/agent-safeguards debate (E7-E9). It overstates timing: 'this week' does not fit E2, E5 and E6, which are dated 9/10-9/17. It also ignores that S2 vs S3 shows flat week-over-week volume, even though S1 labels the topic 'surging'. 'Near-daily press on these same launches' overclaims: the press items include unrelated or off-topic stories such as Astra Security (E17) and a driving story (E16), which also means the 706 headlines (S8) likely include name collisions. The answer gives no caveats, and the 700-point figure is invented."
+  },
+  {
+   "tech": "Jev",
+   "headline": "TypeSafe's typed-output model Jev launches, sparks debate",
+   "point_verdicts": {
+    "supported": 0,
+    "partial": 1,
+    "unsupported": 0
+   },
+   "relevance": 4,
+   "validation": {
+    "points_kept": 1,
+    "points_proposed": 1,
+    "quotes_proposed": 1,
+    "quotes_verified": 1
+   },
+   "notes": "Most of the summary is backed by evidence the answer did not cite. TypeSafe as the developer: E16. Structured, typed output suited to classification and routing: E8, E12. A contentious launch thread: E8, E10, E14. Press and funding talk: E15\u2013E19, S8, S9=0. The claim that attention jumped 'almost entirely off a single launch event' goes too far: S5 (327 threads), S6 (8 front-page stories) and E2\u2013E6 show a wide wave of follow-on discussion, including community projects. The answer gives no caveats at all. It never flags that the stats contradict each other: S3 reports 390 HN mentions in the previous 7 days, yet S1 says 'new' and S7 puts the first mention on 2026-09-15. That makes the 839x multiplier (S4) unreliable. Only one evidence item is cited, and it is a bare title."
+  }
+ ]
+}

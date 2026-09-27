@@ -1,0 +1,624 @@
+{
+ "generated_at": "2026-09-26T21:50:44.063163+00:00",
+ "horizon_days": 28,
+ "definitions": {
+  "sustained": "next-28-day mentions >= 15 and >= 1.5x the pre-trend baseline expectation",
+  "breakout": "next-28-day mentions >= 30 and >= 3x the baseline expectation"
+ },
+ "term": {
+  "as_of_dates": 14,
+  "summary": {
+   "emerging score": {
+    "p@10": 0.871,
+    "p@25": 0.723,
+    "p@50": 0.629,
+    "recall@50": 0.08,
+    "median_lead_days": 12
+   },
+   "raw volume (7 days)": {
+    "p@10": 0.0,
+    "p@25": 0.0,
+    "p@50": 0.0,
+    "recall@50": 0.0,
+    "median_lead_days": null
+   },
+   "raw growth ratio": {
+    "p@10": 0.679,
+    "p@25": 0.537,
+    "p@50": 0.461,
+    "recall@50": 0.058,
+    "median_lead_days": 11.0
+   }
+  },
+  "per_date": [
+   {
+    "as_of": "2026-05-28",
+    "candidates": 34745,
+    "breakouts": 288,
+    "emerging score": {
+     "p@10": 0.5,
+     "p@25": 0.52,
+     "p@50": 0.54
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.3,
+     "p@25": 0.32,
+     "p@50": 0.32
+    }
+   },
+   {
+    "as_of": "2026-06-04",
+    "candidates": 35016,
+    "breakouts": 248,
+    "emerging score": {
+     "p@10": 0.6,
+     "p@25": 0.4,
+     "p@50": 0.44
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.5,
+     "p@25": 0.36,
+     "p@50": 0.3
+    }
+   },
+   {
+    "as_of": "2026-06-11",
+    "candidates": 35142,
+    "breakouts": 267,
+    "emerging score": {
+     "p@10": 0.8,
+     "p@25": 0.6,
+     "p@50": 0.54
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.6,
+     "p@25": 0.32,
+     "p@50": 0.32
+    }
+   },
+   {
+    "as_of": "2026-06-18",
+    "candidates": 35440,
+    "breakouts": 268,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.76,
+     "p@50": 0.54
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.8,
+     "p@25": 0.6,
+     "p@50": 0.48
+    }
+   },
+   {
+    "as_of": "2026-06-25",
+    "candidates": 35652,
+    "breakouts": 264,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.84,
+     "p@50": 0.62
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.6,
+     "p@25": 0.44,
+     "p@50": 0.36
+    }
+   },
+   {
+    "as_of": "2026-07-02",
+    "candidates": 35524,
+    "breakouts": 265,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.8,
+     "p@50": 0.64
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.8,
+     "p@25": 0.6,
+     "p@50": 0.58
+    }
+   },
+   {
+    "as_of": "2026-07-09",
+    "candidates": 35284,
+    "breakouts": 266,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.76,
+     "p@50": 0.66
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.6,
+     "p@25": 0.56,
+     "p@50": 0.48
+    }
+   },
+   {
+    "as_of": "2026-07-16",
+    "candidates": 35098,
+    "breakouts": 256,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.44,
+     "p@50": 0.5
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.8,
+     "p@25": 0.52,
+     "p@50": 0.34
+    }
+   },
+   {
+    "as_of": "2026-07-23",
+    "candidates": 35231,
+    "breakouts": 257,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.96,
+     "p@50": 0.86
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 1.0,
+     "p@25": 0.72,
+     "p@50": 0.5
+    }
+   },
+   {
+    "as_of": "2026-07-30",
+    "candidates": 35045,
+    "breakouts": 240,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.84,
+     "p@50": 0.76
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.7,
+     "p@25": 0.64,
+     "p@50": 0.62
+    }
+   },
+   {
+    "as_of": "2026-08-06",
+    "candidates": 35430,
+    "breakouts": 244,
+    "emerging score": {
+     "p@10": 0.7,
+     "p@25": 0.76,
+     "p@50": 0.68
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.5,
+     "p@25": 0.48,
+     "p@50": 0.46
+    }
+   },
+   {
+    "as_of": "2026-08-13",
+    "candidates": 35457,
+    "breakouts": 275,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.72,
+     "p@50": 0.66
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.8,
+     "p@25": 0.52,
+     "p@50": 0.56
+    }
+   },
+   {
+    "as_of": "2026-08-20",
+    "candidates": 35428,
+    "breakouts": 286,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.92,
+     "p@50": 0.7
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 1.0,
+     "p@25": 0.84,
+     "p@50": 0.56
+    }
+   },
+   {
+    "as_of": "2026-08-27",
+    "candidates": 35244,
+    "breakouts": 285,
+    "emerging score": {
+     "p@10": 0.8,
+     "p@25": 0.8,
+     "p@50": 0.66
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.5,
+     "p@25": 0.6,
+     "p@50": 0.58
+    }
+   }
+  ]
+ },
+ "tech": {
+  "as_of_dates": 14,
+  "summary": {
+   "emerging score": {
+    "p@10": 0.764,
+    "p@25": 0.529,
+    "p@50": 0.359,
+    "recall@50": 0.558,
+    "median_lead_days": 14
+   },
+   "raw volume (7 days)": {
+    "p@10": 0.071,
+    "p@25": 0.054,
+    "p@50": 0.067,
+    "recall@50": 0.102,
+    "median_lead_days": 12
+   },
+   "raw growth ratio": {
+    "p@10": 0.743,
+    "p@25": 0.546,
+    "p@50": 0.361,
+    "recall@50": 0.537,
+    "median_lead_days": 14
+   }
+  },
+  "per_date": [
+   {
+    "as_of": "2026-05-28",
+    "candidates": 264,
+    "breakouts": 7,
+    "emerging score": {
+     "p@10": 0.5,
+     "p@25": 0.36,
+     "p@50": 0.2
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.5,
+     "p@25": 0.28,
+     "p@50": 0.18
+    }
+   },
+   {
+    "as_of": "2026-06-04",
+    "candidates": 263,
+    "breakouts": 10,
+    "emerging score": {
+     "p@10": 0.3,
+     "p@25": 0.2,
+     "p@50": 0.16
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.0
+    },
+    "raw growth ratio": {
+     "p@10": 0.4,
+     "p@25": 0.24,
+     "p@50": 0.16
+    }
+   },
+   {
+    "as_of": "2026-06-11",
+    "candidates": 260,
+    "breakouts": 13,
+    "emerging score": {
+     "p@10": 0.6,
+     "p@25": 0.4,
+     "p@50": 0.22
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.04,
+     "p@50": 0.02
+    },
+    "raw growth ratio": {
+     "p@10": 0.7,
+     "p@25": 0.48,
+     "p@50": 0.26
+    }
+   },
+   {
+    "as_of": "2026-06-18",
+    "candidates": 258,
+    "breakouts": 10,
+    "emerging score": {
+     "p@10": 0.6,
+     "p@25": 0.4,
+     "p@50": 0.26
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.04,
+     "p@50": 0.06
+    },
+    "raw growth ratio": {
+     "p@10": 0.6,
+     "p@25": 0.44,
+     "p@50": 0.28
+    }
+   },
+   {
+    "as_of": "2026-06-25",
+    "candidates": 260,
+    "breakouts": 12,
+    "emerging score": {
+     "p@10": 0.8,
+     "p@25": 0.52,
+     "p@50": 0.3
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.08,
+     "p@50": 0.04
+    },
+    "raw growth ratio": {
+     "p@10": 0.7,
+     "p@25": 0.52,
+     "p@50": 0.3
+    }
+   },
+   {
+    "as_of": "2026-07-02",
+    "candidates": 262,
+    "breakouts": 12,
+    "emerging score": {
+     "p@10": 0.7,
+     "p@25": 0.44,
+     "p@50": 0.36
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.08,
+     "p@50": 0.04
+    },
+    "raw growth ratio": {
+     "p@10": 0.7,
+     "p@25": 0.48,
+     "p@50": 0.32
+    }
+   },
+   {
+    "as_of": "2026-07-09",
+    "candidates": 266,
+    "breakouts": 13,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.4,
+     "p@50": 0.26
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.08,
+     "p@50": 0.08
+    },
+    "raw growth ratio": {
+     "p@10": 0.8,
+     "p@25": 0.4,
+     "p@50": 0.3
+    }
+   },
+   {
+    "as_of": "2026-07-16",
+    "candidates": 262,
+    "breakouts": 15,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.52,
+     "p@50": 0.3
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.2,
+     "p@25": 0.08,
+     "p@50": 0.1
+    },
+    "raw growth ratio": {
+     "p@10": 0.8,
+     "p@25": 0.52,
+     "p@50": 0.3
+    }
+   },
+   {
+    "as_of": "2026-07-23",
+    "candidates": 265,
+    "breakouts": 15,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.56,
+     "p@50": 0.38
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.04,
+     "p@50": 0.08
+    },
+    "raw growth ratio": {
+     "p@10": 0.6,
+     "p@25": 0.56,
+     "p@50": 0.36
+    }
+   },
+   {
+    "as_of": "2026-07-30",
+    "candidates": 260,
+    "breakouts": 16,
+    "emerging score": {
+     "p@10": 0.8,
+     "p@25": 0.52,
+     "p@50": 0.38
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.04,
+     "p@50": 0.06
+    },
+    "raw growth ratio": {
+     "p@10": 0.7,
+     "p@25": 0.52,
+     "p@50": 0.34
+    }
+   },
+   {
+    "as_of": "2026-08-06",
+    "candidates": 264,
+    "breakouts": 20,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.64,
+     "p@50": 0.4
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.0,
+     "p@25": 0.0,
+     "p@50": 0.06
+    },
+    "raw growth ratio": {
+     "p@10": 1.0,
+     "p@25": 0.72,
+     "p@50": 0.44
+    }
+   },
+   {
+    "as_of": "2026-08-13",
+    "candidates": 269,
+    "breakouts": 26,
+    "emerging score": {
+     "p@10": 1.0,
+     "p@25": 0.76,
+     "p@50": 0.6
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.08,
+     "p@50": 0.1
+    },
+    "raw growth ratio": {
+     "p@10": 1.0,
+     "p@25": 0.84,
+     "p@50": 0.58
+    }
+   },
+   {
+    "as_of": "2026-08-20",
+    "candidates": 268,
+    "breakouts": 27,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.84,
+     "p@50": 0.56
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.12,
+     "p@50": 0.14
+    },
+    "raw growth ratio": {
+     "p@10": 1.0,
+     "p@25": 0.76,
+     "p@50": 0.54
+    }
+   },
+   {
+    "as_of": "2026-08-27",
+    "candidates": 273,
+    "breakouts": 35,
+    "emerging score": {
+     "p@10": 0.9,
+     "p@25": 0.84,
+     "p@50": 0.64
+    },
+    "raw volume (7 days)": {
+     "p@10": 0.1,
+     "p@25": 0.08,
+     "p@50": 0.16
+    },
+    "raw growth ratio": {
+     "p@10": 0.9,
+     "p@25": 0.88,
+     "p@50": 0.7
+    }
+   }
+  ]
+ }
+}
