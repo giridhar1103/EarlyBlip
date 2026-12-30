@@ -5,7 +5,7 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-# Runs as the operator identity because it holds the model CLI logins. Its database role can read the
+# Runs as the operator identity because it holds the model API keys. Its database role can read the
 # counts and write only classifications, notes and run records (sql/005_grants.sql, 010_tech.sql).
 User=root
 WorkingDirectory=/opt/earlyblip
@@ -13,6 +13,8 @@ Environment=PYTHONDONTWRITEBYTECODE=1
 Environment=PYTHONUNBUFFERED=1
 Environment=HOME=/root
 Environment="EARLYBLIP_DATABASE_URL=dbname=earlyblip host=/var/run/postgresql"
+# ANTHROPIC_API_KEY, and OPENAI_API_KEY and GOOGLE_API_KEY for the fallbacks
+EnvironmentFile=/etc/earlyblip/operator.env
 Environment=EARLYBLIP_DATA_DIR=/var/lib/earlyblip
 ExecStart=/opt/earlyblip/.venv/bin/python -m earlyblip operator
 Restart=always

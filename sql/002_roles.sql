@@ -1,5 +1,5 @@
 -- Identities. earlyblip (owner) runs ingest and enrichment. root is the private operator: it holds the
--- model CLI logins, so it may read the corpus and write labels, AI outputs and run records, nothing else.
+-- model API keys, so it may read the corpus and write labels, AI outputs and run records, nothing else.
 -- earlyblip-web reads gold and the corpus and can only enqueue questions through a function.
 BEGIN;
 GRANT USAGE ON SCHEMA ops, silver, gold TO root;

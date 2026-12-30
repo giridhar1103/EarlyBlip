@@ -152,7 +152,7 @@ flowchart LR
     R1 -.-> E2
 ```
 
-* Model calls run with tools, MCP servers and hooks disabled. Post text is treated as untrusted data.
+* Model calls go through LangChain chat models (`earlyblip/llm.py`) and are given no tools. Post text is treated as untrusted data.
 * Every call is logged in `ops.llm_call` with purpose, tier, latency, tokens, cost, error kind and fallback depth;
   the Live page reads it. Which provider answered is stored but never shown.
 * Classifications are cached forever, so each phrase costs one call in its lifetime.
@@ -168,7 +168,7 @@ flowchart LR
     subgraph svc[systemd]
         I[earlyblip-ingest<br/>user earlyblip]
         C[earlyblip-counter<br/>user earlyblip]
-        O[earlyblip-operator<br/>root: holds model logins,<br/>narrow write grants]
+        O[earlyblip-operator<br/>root: holds model API keys,<br/>narrow write grants]
     end
     I --> DB[(Postgres)]
     C --> DB
@@ -184,7 +184,7 @@ flowchart LR
 
 Every unit has a memory cap and a CPU quota. The three units that run as service accounts are also sandboxed
 (`ProtectSystem=strict`, `NoNewPrivileges`, `PrivateTmp`). The operator is the exception: it runs as root because
-that is where the model CLI logins live, so it is contained by its narrow database grants instead. The web process keeps the Live payload and the 60 most visited technology pages warm in memory,
+that is the only identity that can read the model API keys, so it is contained by its narrow database grants instead. The web process keeps the Live payload and the 60 most visited technology pages warm in memory,
 so page loads never wait on the slower queries. Static assets carry a version tag because Cloudflare caches
 them in browsers for four hours.
 

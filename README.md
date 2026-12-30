@@ -100,6 +100,9 @@ docs/                     architecture, evaluation write-up, raw results, screen
 
 ## Running it
 
+The model worker reads `ANTHROPIC_API_KEY`, plus `OPENAI_API_KEY` and `GOOGLE_API_KEY` for the fallbacks. Which model
+serves each tier is set at the top of `earlyblip/llm.py`.
+
 ```sh
 cd /opt/earlyblip
 systemctl status earlyblip-ingest earlyblip-counter earlyblip-operator earlyblip-web
