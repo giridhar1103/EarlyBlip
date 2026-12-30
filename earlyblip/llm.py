@@ -1,4 +1,4 @@
-"""Private LLM adapter. Runs subscription-authenticated CLIs under the operator identity.
+"""Private LLM adapter. Sends each prompt to the model provider set for its tier.
 
 Source text is untrusted: every invocation disables tools, MCP servers, hooks, project context and
 session persistence, and asks for schema-constrained JSON. Which provider answered is recorded in
@@ -107,7 +107,7 @@ def _parse_json(text):
 
 
 def _strict(schema):
-    """Codex output schemas require every property to be required and no extras."""
+    """Strict output schemas require every property to be required and no extras."""
     if isinstance(schema, dict):
         out = {k: _strict(v) for k, v in schema.items()}
         if out.get('type') == 'object' and 'properties' in out:

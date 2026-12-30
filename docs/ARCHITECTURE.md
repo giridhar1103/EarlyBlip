@@ -152,7 +152,7 @@ flowchart LR
     R1 -.-> E2
 ```
 
-* Model CLIs run headless with tools, MCP servers and hooks disabled. Post text is treated as untrusted data.
+* Model calls run with tools, MCP servers and hooks disabled. Post text is treated as untrusted data.
 * Every call is logged in `ops.llm_call` with purpose, tier, latency, tokens, cost, error kind and fallback depth;
   the Live page reads it. Which provider answered is stored but never shown.
 * Classifications are cached forever, so each phrase costs one call in its lifetime.

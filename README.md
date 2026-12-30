@@ -69,7 +69,7 @@ computed as of any past date, which is what the backtest uses.
 84,000. A fast model classifies them in parallel batches with real example titles, a couple of fixed rules
 catch what it gets predictably wrong (bare version numbers), and a larger model merges aliases across all names
 at once. Notes are written from the retrieved threads and only published after an exact-quote check. Model
-calls run headless with no tools, treat the text as untrusted, and are logged with latency, tokens, failures
+calls have no access to tools, treat the text as untrusted, and are logged with latency, tokens, failures
 and fallbacks.
 
 ## Results
