@@ -1,102 +1,73 @@
-"""Private LLM adapter. Sends each prompt to the model provider set for its tier.
+"""LLM adapter, built on LangChain chat models. Sends each prompt to the model provider set for its tier.
 
-Source text is untrusted: every invocation disables tools, MCP servers, hooks, project context and
-session persistence, and asks for schema-constrained JSON. Which provider answered is recorded in
-ops.model_run for operators only; nothing public names a model.
+Source text is untrusted: no call is given any tools, and every call asks for schema-constrained JSON. Which
+provider answered is recorded in ops.llm_call for operators only; nothing public names a model.
 """
 import json
 import os
-import subprocess
-import tempfile
 import time
-from pathlib import Path
+from functools import lru_cache
 
-CLAUDE = '/root/.local/bin/claude'
-CODEX = '/usr/local/bin/codex'
-GEMINI = '/usr/local/bin/gemini'
 
-# Tiers, not model names, are what the rest of the code asks for.
+# Tiers, not model names, are what the rest of the code asks for. Later entries are fallbacks.
 TIERS = {
-    'fast': [('claude', 'haiku')],                                   # bulk labeling: one consistent teacher
-    'reason': [('claude', 'sonnet'), ('codex', None), ('gemini', None)],  # answers and briefs
-    'strong': [('claude', 'opus')],                                  # reference labels and judging
-    'mid': [('claude', 'sonnet')],                                   # teacher candidate
+    'fast': [('anthropic', 'claude-haiku-5-5')],                 # bulk labeling: one consistent teacher
+    'reason': [('anthropic', 'claude-sonnet-5-6'), ('openai', 'gpt-6.2-sol'),
+               ('google', 'gemini-3.8-flash')],                  # answers and briefs
+    'strong': [('anthropic', 'claude-opus-5-6')],                # reference labels and judging
+    'mid': [('anthropic', 'claude-sonnet-5-6')],                 # teacher candidate
 }
+KEYS = {'anthropic': 'ANTHROPIC_API_KEY', 'openai': 'OPENAI_API_KEY', 'google': 'GOOGLE_API_KEY'}
+# Dollars per million tokens (input, output), for the cost column of ops.llm_call.
+PRICES = {'claude-haiku-5-5': (0.10, 0.50), 'claude-sonnet-5-6': (2, 10), 'claude-opus-5-6': (4, 20)}
+MAX_TOKENS = 16000
+UNUSABLE = {'refusal', 'content_filter', 'safety', 'prohibited_content', 'max_tokens', 'length',
+            'model_context_window_exceeded', 'schema_enforcement_failed'}
 
 
 class LLMError(RuntimeError):
     pass
 
 
-def _env():
-    return {k: v for k, v in os.environ.items() if k in ('HOME', 'PATH', 'LANG', 'SSL_CERT_FILE', 'SSL_CERT_DIR', 'CODEX_HOME')}
+@lru_cache(maxsize=32)
+def chat_model(provider, model, timeout):
+    """Vendor packages take seconds to load, so only the one in use is imported, at its first call."""
+    key = os.environ.get(KEYS[provider])
+    if not key:
+        raise LLMError(f'{KEYS[provider]} is not set')
+    args = {'model': model, 'api_key': key, 'timeout': timeout, 'max_tokens': MAX_TOKENS, 'max_retries': 1}
+    if provider == 'anthropic':
+        from langchain_anthropic import ChatAnthropic
+
+        return ChatAnthropic(**args)
+    if provider == 'openai':
+        from langchain_openai import ChatOpenAI
+
+        return ChatOpenAI(**args)
+    from langchain_google_genai import ChatGoogleGenerativeAI
+
+    return ChatGoogleGenerativeAI(**args)
 
 
-def _claude(prompt, schema, model, timeout):
-    args = [CLAUDE, '-p', '--output-format', 'json', '--json-schema', json.dumps(schema),
-            '--tools', '', '--strict-mcp-config', '--mcp-config', '{"mcpServers":{}}',
-            '--setting-sources', '', '--settings', '{"disableAllHooks":true}',
-            '--disable-slash-commands', '--no-session-persistence']
-    if model:
-        args += ['--model', model]
-    with tempfile.TemporaryDirectory(prefix='earlyblip-llm-') as work:
-        result = subprocess.run(args, input=prompt, text=True, capture_output=True, cwd=work, env=_env(), timeout=timeout)
-    if result.returncode:
-        detail = result.stderr[-200:] or result.stdout[-300:]
-        raise LLMError(f'claude exited {result.returncode}: {detail}')
-    envelope = json.loads(result.stdout)
-    if envelope.get('is_error'):
-        raise LLMError('claude reported an error: ' + str(envelope.get('result'))[:200])
-    data = envelope.get('structured_output')
-    if data is None:
-        data = _parse_json(envelope.get('result', ''))
-    usage = envelope.get('usage', {})
-    prompt_tokens = sum(usage.get(k) or 0 for k in ('input_tokens', 'cache_creation_input_tokens', 'cache_read_input_tokens'))
-    return data, {'input_tokens': prompt_tokens, 'output_tokens': usage.get('output_tokens'),
-                  'cost_usd': envelope.get('total_cost_usd')}
-
-
-def _codex(prompt, schema, timeout):
-    with tempfile.TemporaryDirectory(prefix='earlyblip-llm-') as work:
-        folder = Path(work)
-        (folder / 'schema.json').write_text(json.dumps(_strict(schema)))
-        output = folder / 'out.json'
-        args = [CODEX, 'exec', '--ignore-user-config', '--skip-git-repo-check', '--ephemeral', '--sandbox', 'read-only',
-                '--color', 'never', '--json', '-C', work, '--output-schema', str(folder / 'schema.json'), '-o', str(output),
-                '-c', 'web_search="disabled"', '-c', 'project_doc_max_bytes=0', '-c', 'approval_policy="never"']
-        for feature in ['shell_tool', 'unified_exec', 'apps', 'plugins', 'multi_agent', 'browser_use', 'computer_use',
-                        'code_mode', 'code_mode_host', 'view_image', 'image_generation', 'skill_search', 'hooks']:
-            args += ['--disable', feature]
-        args.append('-')
-        result = subprocess.run(args, input=prompt, text=True, capture_output=True, env=_env(), timeout=timeout)
-        if result.returncode or not output.exists():
-            raise LLMError(f'codex exited {result.returncode}')
-        for line in result.stdout.splitlines():
-            event = json.loads(line)
-            if event.get('item', {}).get('type') in ('command_execution', 'mcp_tool_call', 'web_search', 'file_change'):
-                raise LLMError('model attempted to use a tool')
-        return json.loads(output.read_text()), {}
-
-
-def _gemini(prompt, schema, timeout):
-    with tempfile.TemporaryDirectory(prefix='earlyblip-llm-') as work:
-        folder = Path(work)
-        policy = folder / 'deny.toml'
-        policy.write_text('[[rule]]\ntoolName = "*"\ndecision = "deny"\npriority = 999\n')
-        settings = folder / 'settings.json'
-        settings.write_text(json.dumps({'tools': {'core': ['__no_tools__']}, 'mcp': {'allowed': ['__none__']},
-                                        'hooksConfig': {'enabled': False}, 'context': {'fileName': '__no_context__'}}))
-        env = {**_env(), 'GEMINI_CLI_SYSTEM_SETTINGS_PATH': str(settings)}
-        args = [GEMINI, '-p', 'Return only the requested JSON.', '--output-format', 'json', '--admin-policy', str(policy),
-                '--extensions', 'none', '--approval-mode', 'default']
-        result = subprocess.run(args, input=prompt + '\nREQUIRED JSON SCHEMA:\n' + json.dumps(schema), text=True,
-                                capture_output=True, cwd=work, env=env, timeout=timeout)
-    if result.returncode:
-        raise LLMError(f'gemini exited {result.returncode}')
-    envelope = json.loads(result.stdout)
-    if envelope.get('stats', {}).get('tools', {}).get('totalCalls', 0):
-        raise LLMError('model attempted to use a tool')
-    return _parse_json(envelope['response']), {}
+def _ask(provider, model, prompt, schema, timeout):
+    options = {'method': 'json_schema', 'include_raw': True}
+    if provider == 'openai':
+        options['strict'] = True
+    llm = chat_model(provider, model, timeout).with_structured_output({'title': 'reply', **_strict(schema)}, **options)
+    try:
+        out = llm.invoke(prompt)
+    except Exception as exc:  # each vendor SDK has its own error classes
+        raise LLMError(f'{type(exc).__name__}: {str(exc)[:300]}') from exc
+    reply = out['raw']
+    stop = str(reply.response_metadata.get('stop_reason') or reply.response_metadata.get('finish_reason') or '').lower()
+    if stop in UNUSABLE:
+        raise LLMError(f'unusable reply: {stop}')
+    data = out['parsed'] if out['parsed'] is not None else _parse_json(reply.text)
+    usage = reply.usage_metadata or {}
+    tokens = usage.get('input_tokens'), usage.get('output_tokens')
+    price = PRICES.get(model)
+    cost = sum((n or 0) * p for n, p in zip(tokens, price)) / 1e6 if price else None
+    return data, {'input_tokens': tokens[0], 'output_tokens': tokens[1], 'cost_usd': cost}
 
 
 def _parse_json(text):
@@ -150,18 +121,13 @@ def complete(prompt, schema, tier='reason', validate=None, timeout=240, purpose=
     for depth, (provider, model) in enumerate(TIERS[tier]):
         started = time.monotonic()
         try:
-            if provider == 'claude':
-                data, usage = _claude(prompt, schema, model, timeout)
-            elif provider == 'codex':
-                data, usage = _codex(prompt, schema, timeout)
-            else:
-                data, usage = _gemini(prompt, schema, timeout)
+            data, usage = _ask(provider, model, prompt, schema, timeout)
             if validate:
                 data = validate(data)
             seconds = time.monotonic() - started
             _record(tier, purpose, True, seconds, provider, model, depth, usage)
             return data, {'provider': provider, 'model': model, 'seconds': round(seconds, 1), **usage}
-        except (LLMError, subprocess.SubprocessError, OSError, ValueError, KeyError, TypeError) as exc:
+        except (LLMError, ValueError, KeyError, TypeError) as exc:
             message = f'{type(exc).__name__}: {str(exc)[:200]}'
             _record(tier, purpose, False, time.monotonic() - started, provider, model, depth, error=message)
             errors.append(f'{provider}: {message}')

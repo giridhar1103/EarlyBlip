@@ -3,7 +3,8 @@ name = "earlyblip"
 version = "1.0.0"
 description = "Which technologies software engineers are starting to talk about, from Hacker News and GDELT"
 requires-python = ">=3.12"
-dependencies = ["fastapi", "uvicorn", "psycopg[binary]", "httpx", "pydantic", "numpy"]
+dependencies = ["fastapi", "uvicorn", "psycopg[binary]", "httpx", "pydantic", "numpy",
+                "langchain-anthropic>=1.9,<2", "langchain-openai>=1.8,<2", "langchain-google-genai>=4.6,<5"]
 
 [project.optional-dependencies]
 eval = ["scikit-learn", "scipy"]
